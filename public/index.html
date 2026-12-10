@@ -130,7 +130,26 @@
       </header>
       <h2 id="ficha-titulo"></h2>
       <dl id="ficha-datos" class="ficha__datos"></dl>
-      <fieldset class="ficha__cambio">
+      <button type="button" class="enlace-boton" id="ficha-editar">✎ Corregir descripción, responsable o fecha</button>
+      <fieldset class="ficha__cambio" id="ficha-edicion" hidden>
+        <legend>Corregir datos de la tarea</legend>
+        <label>Descripción
+          <textarea id="ed-titulo" rows="2" maxlength="300"></textarea>
+        </label>
+        <div class="ficha__dos">
+          <label>Responsable <select id="ed-responsable"></select></label>
+          <label>Fecha límite <input id="ed-fecha" type="date" /></label>
+        </div>
+        <label>Apoyo <input id="ed-apoyo" type="text" maxlength="200" placeholder="Nombres separados por comas" /></label>
+        <label>Entregable <input id="ed-entregable" type="text" maxlength="300" /></label>
+        <label>Nota del plan <textarea id="ed-nota" rows="2" maxlength="500"></textarea></label>
+        <p id="ed-error" class="error" role="alert"></p>
+        <div class="ficha__botones">
+          <button type="button" class="boton boton--linea" id="ed-cancelar">Cancelar</button>
+          <button type="button" class="boton" id="ed-guardar">Guardar corrección</button>
+        </div>
+      </fieldset>
+      <fieldset class="ficha__cambio" id="ficha-actualizar">
         <legend>Actualizar</legend>
         <label>Estado
           <select id="ficha-estado">

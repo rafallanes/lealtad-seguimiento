@@ -108,7 +108,7 @@ function filaTarea(t, extra = '') {
   return `<div class="tarea tarea--${e}" data-id="${t.id}">
     <button class="check" type="button" data-check="${t.id}" aria-label="${abierta(t) ? 'Marcar como hecha' : 'Reabrir'}: ${esc(t.titulo)}">${e === 'hecho' ? '✓' : ''}</button>
     <div>
-      <div class="tarea__titulo" data-abrir="${t.id}"><span class="etiqueta">${t.id}</span> ${esc(t.titulo)}</div>
+      <div class="tarea__titulo" data-abrir="${t.id}"><span class="etiqueta">${t.id}</span> ${esc(t.titulo)}${t.editada ? '<span class="editada" title="Corregida desde la web">corregida</span>' : ''}</div>
       <div class="tarea__meta">
         <span class="persona">${esc(t.responsable)}</span>${t.apoyo ? `<span>apoyo: ${esc(t.apoyo)}</span>` : ''}
         ${t.entregable ? `<span>→ ${esc(t.entregable)}</span>` : ''}
@@ -216,6 +216,7 @@ function abrirFicha(id, estadoPropuesto) {
   const t = tarea(id), s = D.estados[id]; abiertaId = id;
   $('#ficha-id').textContent = `${t.id} · ${D.areas.find((a) => a.id === t.area)?.nombre || ''}`;
   $('#ficha-titulo').textContent = t.titulo;
+  modoEdicion(false);
   const carpeta = D.carpetas[t.carpeta];
   const deps = (t.depende || []).map(tarea).filter(Boolean), deps2 = dependientes(t);
   const fila = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : '';
@@ -229,11 +230,42 @@ function abrirFicha(id, estadoPropuesto) {
   $('#ficha-evidencia').value = s?.evidencia || '';
   $('#ficha-nota').value = '';
   $('#ficha-error').textContent = '';
-  $('#ficha-historial').innerHTML = (s?.historial || []).slice().reverse().map((h) => `<li>${fmtHora(h.fecha)} · <b>${esc(h.por)}</b>: ${NOMBRE_ESTADO[h.estado]}${h.nota ? ` — «${esc(h.nota)}»` : ''}</li>`).join('') || '<li>Sin cambios todavía.</li>';
+  pintarHistorial(s);
   actualizarObligatorio();
   $('#ficha').showModal();
   if (estadoPropuesto === 'hecho') $('#ficha-evidencia').focus();
 }
+const NOMBRE_CAMPO = { titulo: 'descripción', responsable: 'responsable', apoyo: 'apoyo', fecha: 'fecha', entregable: 'entregable', nota: 'nota del plan' };
+function pintarHistorial(s) {
+  $('#ficha-historial').innerHTML = (s?.historial || []).slice().reverse().map((h) => h.tipo === 'edicion'
+    ? `<li>${fmtHora(h.fecha)} · <b>${esc(h.por)}</b> corrigió ${h.cambios.map((c) => `<span class="cambio">${NOMBRE_CAMPO[c.campo] || esc(c.campo)}: «${esc(c.antes)}» → «${esc(c.despues)}»</span>`).join('; ')}</li>`
+    : `<li>${fmtHora(h.fecha)} · <b>${esc(h.por)}</b>: ${NOMBRE_ESTADO[h.estado]}${h.nota ? ` — «${esc(h.nota)}»` : ''}</li>`).join('') || '<li>Sin cambios todavía.</li>';
+}
+function modoEdicion(on) {
+  $('#ficha-edicion').hidden = !on; $('#ficha-actualizar').hidden = on; $('#ficha-editar').hidden = on; $('#ed-error').textContent = '';
+  if (!on) return;
+  const t = tarea(abiertaId);
+  $('#ed-responsable').innerHTML = [...PERSONAS, 'Todos'].map((p) => `<option${p === t.responsable ? ' selected' : ''}>${esc(p)}</option>`).join('');
+  for (const k of ['titulo', 'fecha', 'apoyo', 'entregable', 'nota']) $('#ed-' + k).value = t[k] || '';
+  $('#ed-titulo').focus();
+}
+$('#ficha-editar').addEventListener('click', () => modoEdicion(true));
+$('#ed-cancelar').addEventListener('click', () => modoEdicion(false));
+$('#ed-guardar').addEventListener('click', async () => {
+  const campos = Object.fromEntries(['titulo', 'responsable', 'fecha', 'apoyo', 'entregable', 'nota'].map((k) => [k, $('#ed-' + k).value.trim()]));
+  if (campos.titulo.length < 5) { $('#ed-error').textContent = 'La descripción es demasiado corta.'; return; }
+  if (!campos.fecha) { $('#ed-error').textContent = 'Pon una fecha límite.'; return; }
+  $('#ed-guardar').disabled = true;
+  try {
+    const r = await api('editar', { method: 'POST', body: JSON.stringify({ id: abiertaId, por: yo, campos }) });
+    D.estados[abiertaId] = r.estado;
+    D.tareas = D.tareas.map((t) => (t.id === abiertaId ? r.tarea : t));
+    pintarTodo(); abrirFicha(abiertaId); avisar(`${abiertaId} corregida`);
+  } catch (err) {
+    if (err.status === 401) return mostrarAcceso('El código ha cambiado: vuelve a entrar.');
+    $('#ed-error').textContent = err.message;
+  } finally { $('#ed-guardar').disabled = false; }
+});
 function actualizarObligatorio() { $('#ev-obl').hidden = $('#ficha-estado').value !== 'hecho'; }
 $('#ficha-estado').addEventListener('change', actualizarObligatorio);
 $('#ficha-guardar').addEventListener('click', async (e) => {

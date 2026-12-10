@@ -15,6 +15,7 @@ Web interna para el seguimiento del plan de acción hacia la acreditación de Fu
 - Asistente de prioridades. Ordena las tareas por fecha, por próximo hito y por cuántas tareas desbloquea cada una. Entiende preguntas como «¿qué tiene Yolanda este mes?».
 - Texto para WhatsApp listo para pegar en el grupo.
 - Informe imprimible para la Junta y exportación a CSV.
+- Corrección de cada tarea desde la propia web (descripción, responsable, apoyo, fecha, entregable y nota), con el antes y el después en el historial.
 - Historial de cambios de cada tarea: quién la tocó y cuándo.
 
 Los datos de las tareas **no** son públicos. Solo los sirve la función `/api` cuando la petición lleva el código de acceso. La web lleva `noindex`.
@@ -30,6 +31,10 @@ Los datos de las tareas **no** son públicos. Solo los sirve la función `/api` 
 El estado de las tareas se guarda en Netlify Blobs y sobrevive a los nuevos despliegues. Para cambiar el código, edita la variable y vuelve a desplegar.
 
 ## Cómo cambiar las tareas
+
+Para corregir una tarea existente, lo más fácil es hacerlo desde la web: abre la tarea y pulsa «Corregir descripción, responsable o fecha». Lo corregido en la web **prevalece** sobre `datos/tareas.json` en esos campos. Si vuelves a dejar un campo como estaba en el JSON, la corrección se borra.
+
+Para añadir o quitar tareas, área, carpeta, subprincipio o dependencias, hay que tocar el JSON:
 
 El plan está en `datos/tareas.json`. Se puede editar en GitHub con el lápiz. Al guardar, Netlify redespliega solo.
 
