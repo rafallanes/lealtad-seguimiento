@@ -10,6 +10,7 @@ Web interna para el seguimiento del plan de acción hacia la acreditación de Fu
   - lo bloqueado;
   - lo que vence en 7 días y sigue sin empezar;
   - lo que no tiene dueño («Todos»).
+- Filtro por plazo (7, 15 o 30 días, vencidas o hasta una fecha), que agrupa por Hoy / Esta semana / La semana que viene / mes. Los plazos cortos incluyen siempre lo vencido.
 - Mapa con los hitos y las tareas mes a mes.
 - Vista por subprincipio de Lealtad.
 - Asistente de prioridades. Ordena las tareas por fecha, por próximo hito y por cuántas tareas desbloquea cada una. Entiende preguntas como «¿qué tiene Yolanda este mes?».

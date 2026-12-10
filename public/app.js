@@ -18,6 +18,7 @@ let D = null;                 // datos del servidor
 let yo = localStorage.getItem('lealtad-yo') || '';
 let codigo = localStorage.getItem('lealtad-codigo') || '';
 let soloMio = false;
+let plazo = localStorage.getItem('lealtad-plazo') ?? '';  // '', 'vencidas', '7', '14', '31' o 'hasta'
 
 /* ---------- Estado de cada tarea ---------- */
 const estadoDe = (t) => D.estados[t.id]?.estado || t.estadoInicial || 'pendiente';
@@ -132,6 +133,13 @@ function filtradas() {
     const e = estadoDe(t);
     if (est === 'abiertas' ? e === 'hecho' : est && e !== est) return false;
     if (area && t.area !== area) return false;
+    if (plazo) {
+      const d = dias(t.fecha), venc = e !== 'hecho' && d < 0;
+      if (plazo === 'vencidas' && !venc) return false;
+      if (plazo === 'hasta' && t.fecha > $('#f-hasta').value) return false;
+      if (/^\d+$/.test(plazo) && d > +plazo) return false;
+      if (plazo !== 'vencidas' && d < 0 && !venc) return false; // lo ya hecho y pasado no es corto plazo
+    }
     if (txt && !`${t.id} ${t.titulo} ${t.responsable} ${t.apoyo} ${t.lealtad} ${t.entregable} ${t.nota}`.toLowerCase().includes(txt)) return false;
     return true;
   }).sort((a, b) => a.fecha.localeCompare(b.fecha));
@@ -139,6 +147,18 @@ function filtradas() {
 function pintarTareas() {
   const lista = filtradas();
   if (!lista.length) { $('#lista-tareas').innerHTML = '<p class="vacio">No hay tareas con estos filtros. 🎉</p>'; return; }
+  const modo = $('#f-agrupar').value === 'auto' ? (plazo ? 'fecha' : 'area') : $('#f-agrupar').value;
+  if (modo === 'fecha') {
+    const grupos = new Map();
+    for (const t of lista) {
+      const k = tramo(t);
+      if (!grupos.has(k.clave)) grupos.set(k.clave, { ...k, ts: [] });
+      grupos.get(k.clave).ts.push(t);
+    }
+    $('#lista-tareas').innerHTML = [...grupos.values()].map((g) =>
+      `<section class="grupo${g.clave === '0' ? ' grupo--vencidas' : ''}"><h2>${esc(g.nombre)} <small>${g.ts.length} ${g.ts.length === 1 ? 'tarea' : 'tareas'}</small></h2>${g.ts.map((t) => filaTarea(t)).join('')}</section>`).join('');
+    return;
+  }
   $('#lista-tareas').innerHTML = D.areas.map((a) => {
     const ts = lista.filter((t) => t.area === a.id);
     if (!ts.length) return '';
@@ -146,6 +166,29 @@ function pintarTareas() {
     return `<section class="grupo"><h2>${esc(a.nombre)} <small>${h}/${todas.length} hechas</small></h2>${ts.map((t) => filaTarea(t)).join('')}</section>`;
   }).join('');
 }
+// Tramo temporal de una tarea para agrupar por fecha (semanas de lunes a domingo)
+function tramo(t) {
+  const d = dias(t.fecha);
+  if (abierta(t) && d < 0) return { clave: '0', nombre: 'Vencidas' };
+  if (d === 0) return { clave: '1', nombre: 'Hoy' };
+  const finSemana = 7 - ((hoy().getDay() + 6) % 7) - 1; // días hasta el domingo
+  if (d > 0 && d <= finSemana) return { clave: '2', nombre: 'Esta semana' };
+  if (d > finSemana && d <= finSemana + 7) return { clave: '3', nombre: 'La semana que viene' };
+  const f = fechaDe(t.fecha);
+  const mes = f.toLocaleDateString('es-ES', { month: 'long', year: 'numeric' });
+  return { clave: '4-' + t.fecha.slice(0, 7), nombre: mes.charAt(0).toUpperCase() + mes.slice(1) };
+}
+function marcarPlazo() {
+  $$('[data-plazo]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.plazo === plazo)));
+}
+$$('[data-plazo]').forEach((b) => b.addEventListener('click', () => {
+  plazo = b.dataset.plazo; $('#f-hasta').value = ''; localStorage.setItem('lealtad-plazo', plazo); marcarPlazo(); pintarTareas();
+}));
+$('#f-hasta').addEventListener('change', (e) => {
+  plazo = e.target.value ? 'hasta' : ''; localStorage.setItem('lealtad-plazo', plazo === 'hasta' ? '' : plazo); marcarPlazo(); pintarTareas();
+});
+$('#f-agrupar').addEventListener('change', pintarTareas);
+marcarPlazo();
 ['#f-resp', '#f-estado', '#f-area'].forEach((s) => $(s).addEventListener('change', pintarTareas));
 $('#f-texto').addEventListener('input', pintarTareas);
 $('#b-mio').addEventListener('click', (e) => { soloMio = !soloMio; e.target.setAttribute('aria-pressed', String(soloMio)); pintarTareas(); });

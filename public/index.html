@@ -54,6 +54,18 @@
     <main>
       <!-- TAREAS -->
       <section data-panel="tareas">
+        <div class="plazos" role="group" aria-label="Plazo">
+          <span class="plazos__titulo" title="Los plazos cortos incluyen siempre lo vencido">Plazo (con lo vencido)</span>
+          <button type="button" class="chip" data-plazo="">Todo</button>
+          <button type="button" class="chip" data-plazo="vencidas">Vencidas</button>
+          <button type="button" class="chip" data-plazo="7">7 días</button>
+          <button type="button" class="chip" data-plazo="15">15 días</button>
+          <button type="button" class="chip" data-plazo="30">30 días</button>
+          <label class="plazos__hasta">o hasta el <input id="f-hasta" type="date" /></label>
+          <label class="plazos__agrupar">Agrupar por
+            <select id="f-agrupar"><option value="auto">Automático</option><option value="area">Área</option><option value="fecha">Fecha</option></select>
+          </label>
+        </div>
         <div class="filtros">
           <label>Responsable <select id="f-resp"></select></label>
           <label>Estado
