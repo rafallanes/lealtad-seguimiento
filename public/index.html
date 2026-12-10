@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Plan Lealtad · Holystic ProÁfrica</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/estilos.css" />
+</head>
+<body>
+  <!-- Acceso -->
+  <section id="acceso" class="acceso" hidden>
+    <form id="form-acceso" class="acceso__caja">
+      <img src="/img/logo.svg" alt="Holystic ProÁfrica" width="200" height="46" />
+      <h1>Plan de acción Fundación Lealtad</h1>
+      <p>Seguimiento interno de la Junta Directiva.</p>
+      <label>¿Quién eres?
+        <select id="acceso-persona" required><option value="">Elige tu nombre</option></select>
+      </label>
+      <label>Código de acceso
+        <input id="acceso-codigo" type="password" autocomplete="current-password" required />
+      </label>
+      <button class="boton" type="submit">Entrar</button>
+      <p id="acceso-error" class="error" role="alert"></p>
+    </form>
+  </section>
+
+  <!-- Aplicación -->
+  <div id="app" hidden>
+    <header class="cabecera">
+      <div class="cabecera__fila">
+        <img src="/img/logo.svg" alt="Holystic ProÁfrica" width="170" height="39" />
+        <div class="cabecera__titulo">
+          <strong>Plan de acción Fundación Lealtad</strong>
+          <span id="sub-cabecera"></span>
+        </div>
+        <div class="cabecera__usuario">
+          <span id="yo"></span>
+          <button id="salir" class="enlace" type="button">Salir</button>
+        </div>
+      </div>
+      <div class="kpis" id="kpis"></div>
+      <nav class="pestanas" role="tablist" aria-label="Vistas">
+        <button role="tab" data-vista="tareas" aria-selected="true">Tareas</button>
+        <button role="tab" data-vista="colgadas">Colgadas <span class="contador" id="n-colgadas"></span></button>
+        <button role="tab" data-vista="mapa">Mapa</button>
+        <button role="tab" data-vista="lealtad">Por subprincipio</button>
+        <button role="tab" data-vista="asistente">Asistente</button>
+        <button role="tab" data-vista="informe">Informe</button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- TAREAS -->
+      <section data-panel="tareas">
+        <div class="filtros">
+          <label>Responsable <select id="f-resp"></select></label>
+          <label>Estado
+            <select id="f-estado">
+              <option value="abiertas">Abiertas</option>
+              <option value="">Todas</option>
+              <option value="pendiente">Pendientes</option>
+              <option value="en_curso">En curso</option>
+              <option value="bloqueado">Bloqueadas</option>
+              <option value="hecho">Hechas</option>
+            </select>
+          </label>
+          <label>Área <select id="f-area"><option value="">Todas</option></select></label>
+          <label class="crece">Buscar <input id="f-texto" type="search" placeholder="Palabra, id, subprincipio…" /></label>
+          <button id="b-mio" class="boton boton--linea" type="button">Solo lo mío</button>
+          <button id="b-whatsapp" class="boton boton--linea" type="button">Texto para WhatsApp</button>
+        </div>
+        <div id="lista-tareas"></div>
+      </section>
+
+      <!-- COLGADAS -->
+      <section data-panel="colgadas" hidden>
+        <p class="intro">Lo que no puede quedarse colgado: tareas vencidas, sin un responsable concreto, bloqueadas o que vencen en 7 días y siguen sin empezar.</p>
+        <div id="lista-colgadas"></div>
+      </section>
+
+      <!-- MAPA -->
+      <section data-panel="mapa" hidden>
+        <p class="intro">Hitos hasta la solicitud del análisis y tareas de cada mes. Pulsa una tarea para ver el detalle.</p>
+        <div id="hitos" class="hitos"></div>
+        <div id="mapa" class="mapa"></div>
+      </section>
+
+      <!-- LEALTAD -->
+      <section data-panel="lealtad" hidden>
+        <p class="intro">Tareas agrupadas por los subprincipios de Fundación Lealtad a los que dan respuesta. La agrupación por bloques es orientativa: el código de cada subprincipio es el del Diagnóstico.</p>
+        <div id="lista-lealtad"></div>
+      </section>
+
+      <!-- ASISTENTE -->
+      <section data-panel="asistente" hidden>
+        <p class="intro">Pregunta por prioridades. El asistente ordena las tareas abiertas según la fecha, el próximo hito y las tareas que dependen de cada una.</p>
+        <div class="sugerencias" id="sugerencias">
+          <button type="button" data-q="¿Qué toca hoy?">¿Qué toca hoy?</button>
+          <button type="button" data-q="¿Qué es lo mío esta semana?">¿Qué es lo mío esta semana?</button>
+          <button type="button" data-q="¿Qué falta para el próximo hito?">¿Qué falta para el próximo hito?</button>
+          <button type="button" data-q="¿Qué está colgado?">¿Qué está colgado?</button>
+          <button type="button" data-q="¿Qué bloquea más cosas?">¿Qué bloquea más cosas?</button>
+        </div>
+        <div id="chat" class="chat" aria-live="polite"></div>
+        <form id="form-chat" class="form-chat">
+          <input id="pregunta" type="text" placeholder="Ej.: ¿Qué tiene pendiente Yolanda este mes?" autocomplete="off" />
+          <button class="boton" type="submit">Preguntar</button>
+        </form>
+      </section>
+
+      <!-- INFORME -->
+      <section data-panel="informe" hidden>
+        <div class="filtros no-imprimir">
+          <button id="b-imprimir" class="boton" type="button">Imprimir / guardar PDF</button>
+          <button id="b-csv" class="boton boton--linea" type="button">Descargar CSV</button>
+        </div>
+        <div id="informe"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Ficha de tarea -->
+  <dialog id="ficha" class="ficha">
+    <form method="dialog" id="form-ficha">
+      <header class="ficha__cab">
+        <span id="ficha-id" class="etiqueta"></span>
+        <button class="cerrar" value="cancelar" aria-label="Cerrar">×</button>
+      </header>
+      <h2 id="ficha-titulo"></h2>
+      <dl id="ficha-datos" class="ficha__datos"></dl>
+      <fieldset class="ficha__cambio">
+        <legend>Actualizar</legend>
+        <label>Estado
+          <select id="ficha-estado">
+            <option value="pendiente">Pendiente</option>
+            <option value="en_curso">En curso</option>
+            <option value="bloqueado">Bloqueada</option>
+            <option value="hecho">Hecha</option>
+          </select>
+        </label>
+        <label>Prueba (enlace al documento, acta, captura…) <span class="obligatorio" id="ev-obl">obligatoria para marcarla como hecha</span>
+          <input id="ficha-evidencia" type="text" placeholder="https://drive.google.com/…" />
+        </label>
+        <label>Nota
+          <textarea id="ficha-nota" rows="2" placeholder="Qué se ha hecho, qué falta, a quién se espera…"></textarea>
+        </label>
+        <p id="ficha-error" class="error" role="alert"></p>
+        <div class="ficha__botones">
+          <button class="boton boton--linea" value="cancelar">Cancelar</button>
+          <button class="boton" id="ficha-guardar" value="guardar">Guardar</button>
+        </div>
+      </fieldset>
+      <details class="ficha__historial"><summary>Historial</summary><ol id="ficha-historial"></ol></details>
+    </form>
+  </dialog>
+
+  <div id="aviso" class="aviso-flotante" role="status" hidden></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

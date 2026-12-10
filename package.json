@@ -1,0 +1,12 @@
+{
+  "name": "lealtad-seguimiento",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "local": "node tools/comprobar-datos.mjs && node tools/servidor-local.mjs",
+    "test": "node tools/comprobar-datos.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13"
+  }
+}

@@ -1,0 +1,817 @@
+{
+ "actualizado": "2026-12-10",
+ "personas": [
+  "Pablo",
+  "Luis Manuel",
+  "Rafa",
+  "Mateo",
+  "Yolanda",
+  "Juan",
+  "Cecilia"
+ ],
+ "roles": {
+  "Pablo": "Presidente · Relaciones públicas, eventos y coordinación con miembros y asociados",
+  "Luis Manuel": "Vicepresidente · Auditoría",
+  "Rafa": "Secretario · Administración, actas, planificación de proyectos y web",
+  "Mateo": "Tesorero · Voluntariado (pendiente de confirmar)",
+  "Yolanda": "Vocal · Área financiera, transparencia y seguimiento mensual de proyectos",
+  "Juan": "Vocal · Comunicación y notas de prensa",
+  "Cecilia": "Vocal · Matronas y prevención"
+ },
+ "areas": [
+  {
+   "id": "G",
+   "nombre": "Órgano de gobierno",
+   "descripcion": "Junta Directiva y Asamblea: reuniones, actas y acuerdos"
+  },
+  {
+   "id": "A",
+   "nombre": "Auditoría",
+   "descripcion": "Auditoría 2024 pendiente, inmovilizado y auditoría 2026"
+  },
+  {
+   "id": "F",
+   "nombre": "Financiero",
+   "descripcion": "Gastos, justificantes, cierre contable y fiscalidad"
+  },
+  {
+   "id": "P",
+   "nombre": "Planificación y seguimiento de proyectos",
+   "descripcion": "Planes, informes de seguimiento, memoria e impacto"
+  },
+  {
+   "id": "C",
+   "nombre": "Comunicación y voluntariado",
+   "descripcion": "Web, donantes, marca y registro de voluntarios"
+  },
+  {
+   "id": "I",
+   "nombre": "Temas internos",
+   "descripcion": "Registros oficiales (RNA, Interior) y expediente Lealtad"
+  }
+ ],
+ "hitos": [
+  {
+   "fecha": "2026-12-17",
+   "nombre": "Junta Directiva",
+   "detalle": "Renuncias, políticas, Plan 2027"
+  },
+  {
+   "fecha": "2027-01-21",
+   "nombre": "Asamblea General",
+   "detalle": "Cuentas 2024-25 y Presupuesto 2027"
+  },
+  {
+   "fecha": "2027-02-15",
+   "nombre": "Interior al día",
+   "detalle": "Rendición 2024-25 y DUP confirmada"
+  },
+  {
+   "fecha": "2027-03-31",
+   "nombre": "Junta de cierre",
+   "detalle": "Memoria, impacto y cuentas 2026"
+  },
+  {
+   "fecha": "2027-05-31",
+   "nombre": "Auditoría 2026",
+   "detalle": "Informe del auditor"
+  },
+  {
+   "fecha": "2027-06-30",
+   "nombre": "Asamblea",
+   "detalle": "Cuentas auditadas 2026"
+  },
+  {
+   "fecha": "2027-09-30",
+   "nombre": "Solicitud a Lealtad",
+   "detalle": "Ruta A"
+  }
+ ],
+ "bloques": {
+  "1": "Fin social",
+  "2": "Planificación y seguimiento",
+  "3": "Órgano de gobierno",
+  "4": "Financiación",
+  "5": "Control de fondos",
+  "6": "Presupuesto y cuentas",
+  "7": "Comunicación y transparencia",
+  "8": "Voluntariado",
+  "9": "Cumplimiento legal y rendición de cuentas"
+ },
+ "carpetas": {
+  "raiz": {
+   "nombre": "Fundación Lealtad 2026",
+   "url": "https://drive.google.com/drive/folders/14Z219it68wLSVAYl972hM72R4kCrufHH"
+  },
+  "gestion": {
+   "nombre": "00 Gestión del proyecto",
+   "url": "https://drive.google.com/drive/folders/1hgkNEqU1cS_g2im_M8QFTpEK9Mef6gsd"
+  },
+  "junta": {
+   "nombre": "01 Junta Directiva diciembre 2026",
+   "url": "https://drive.google.com/drive/folders/1NCfK6UvHSoTNaWeUKGIrZNregUlTZa36"
+  },
+  "politicas": {
+   "nombre": "02 Políticas y procedimientos nuevos",
+   "url": "https://drive.google.com/drive/folders/1AHqgfev-tDfhZeO-9myMXz-aEANoI-sK"
+  },
+  "plan": {
+   "nombre": "03 Planificación y presupuesto",
+   "url": "https://drive.google.com/drive/folders/1Mg30OCkEfjLp3ZXP92W_ILuJoiE_2aLO"
+  },
+  "plantillas": {
+   "nombre": "04 Plantillas y registros (cierre 2026)",
+   "url": "https://drive.google.com/drive/folders/1RdB-E72L8RNYJRDtI9tqWHjwWDEP9xdM"
+  },
+  "evidencias": {
+   "nombre": "05 Evidencias",
+   "url": "https://drive.google.com/drive/folders/1OBUT-nj7DVsM0JwnFasdxi4joEzxFlZL"
+  },
+  "actas": {
+   "nombre": "06 Libro de Actas",
+   "url": "https://drive.google.com/drive/folders/14cSumqg5v8GnIT5dL3I9PWw-UJEA0NAE"
+  },
+  "web": {
+   "nombre": "Repositorio de la web (GitHub)",
+   "url": "https://github.com/rafallanes/ONG-holystic"
+  }
+ },
+ "tareas": [
+  {
+   "id": "G1",
+   "area": "G",
+   "titulo": "Enviar la convocatoria de la Junta del 17/12 con toda la documentación",
+   "responsable": "Rafa",
+   "apoyo": "",
+   "fecha": "2026-12-10",
+   "estadoInicial": "en_curso",
+   "entregable": "Correo + invitación a los 9 miembros",
+   "lealtad": "3C",
+   "nota": "Borrador en Gmail con el PDF. Falta: evento de Meet e invitación, compartir la carpeta y enviar.",
+   "carpeta": "junta",
+   "depende": []
+  },
+  {
+   "id": "G2",
+   "area": "G",
+   "titulo": "Hablar con Iñaki y Laura: que asistan el 17/12 y entreguen su carta de renuncia",
+   "responsable": "Pablo",
+   "apoyo": "Rafa",
+   "fecha": "2026-12-11",
+   "estadoInicial": "pendiente",
+   "entregable": "2 cartas de renuncia",
+   "lealtad": "3A · 3C",
+   "nota": "En privado, no en el chat del grupo",
+   "carpeta": "junta",
+   "depende": []
+  },
+  {
+   "id": "G3",
+   "area": "G",
+   "titulo": "Revisar los borradores antes de la Junta: políticas, Plan 2026-2027 y Presupuesto 2027",
+   "responsable": "Todos",
+   "apoyo": "",
+   "fecha": "2026-12-15",
+   "estadoInicial": "pendiente",
+   "entregable": "Comentarios en los documentos",
+   "lealtad": "2A · 5D · 6A",
+   "nota": "",
+   "carpeta": "junta",
+   "depende": []
+  },
+  {
+   "id": "G4",
+   "area": "G",
+   "titulo": "Celebrar la Junta del 17/12: actas y diligencias, renuncias, políticas, Plan y Presupuesto 2027, convocar Asamblea, declaraciones de vínculos",
+   "responsable": "Pablo",
+   "apoyo": "Rafa",
+   "fecha": "2026-12-17",
+   "estadoInicial": "pendiente",
+   "entregable": "Acta firmada + 7 declaraciones",
+   "lealtad": "3C · 3E · 9D",
+   "nota": "Grabar con Gemini; acta en 48 h",
+   "carpeta": "junta",
+   "depende": []
+  },
+  {
+   "id": "G5",
+   "area": "G",
+   "titulo": "Imprimir, firmar y archivar en el Libro de Actas todas las actas 2025-2026; escanearlas a Drive",
+   "responsable": "Rafa",
+   "apoyo": "Pablo",
+   "fecha": "2026-12-31",
+   "estadoInicial": "pendiente",
+   "entregable": "Libro de Actas + PDF en Drive",
+   "lealtad": "3C · 9D",
+   "nota": "Secretario + Vº Bº Presidente",
+   "carpeta": "actas",
+   "depende": [
+    "G4"
+   ]
+  },
+  {
+   "id": "G6",
+   "area": "G",
+   "titulo": "Asamblea General: aprobar cuentas 2024-2025 y Presupuesto 2027",
+   "responsable": "Rafa",
+   "apoyo": "Pablo, Yolanda, Luis Manuel",
+   "fecha": "2027-01-21",
+   "estadoInicial": "pendiente",
+   "entregable": "Acta de la Asamblea",
+   "lealtad": "6A · 9D",
+   "nota": "Comprobar plazo de convocatoria en Estatutos",
+   "carpeta": "junta",
+   "depende": [
+    "F3",
+    "G4"
+   ]
+  },
+  {
+   "id": "G7",
+   "area": "G",
+   "titulo": "Junta de marzo: liquidación 2026, memoria, impacto, canal de denuncias y formulación de cuentas 2026",
+   "responsable": "Pablo",
+   "apoyo": "Rafa",
+   "fecha": "2027-03-31",
+   "estadoInicial": "pendiente",
+   "entregable": "Acta",
+   "lealtad": "2B · 2D · 6A · 9A",
+   "nota": "",
+   "carpeta": "junta",
+   "depende": []
+  },
+  {
+   "id": "G8",
+   "area": "G",
+   "titulo": "Asamblea de junio: aprobar las cuentas auditadas de 2026",
+   "responsable": "Rafa",
+   "apoyo": "Pablo",
+   "fecha": "2027-06-30",
+   "estadoInicial": "pendiente",
+   "entregable": "Acta",
+   "lealtad": "9D",
+   "nota": "",
+   "carpeta": "junta",
+   "depende": [
+    "A5"
+   ]
+  },
+  {
+   "id": "G9",
+   "area": "G",
+   "titulo": "Mínimo 3 Juntas en 2027 (mar, jun, dic) con más del 50 % de asistencia; en diciembre, Plan y Presupuesto 2028",
+   "responsable": "Pablo",
+   "apoyo": "Rafa",
+   "fecha": "2027-12-15",
+   "estadoInicial": "pendiente",
+   "entregable": "Actas",
+   "lealtad": "2A · 3C",
+   "nota": "Cada miembro debe asistir al menos a una",
+   "carpeta": "junta",
+   "depende": []
+  },
+  {
+   "id": "A1",
+   "area": "A",
+   "titulo": "Reunir la información de la auditoría 2024 y del inmovilizado de 19.960 € y pedir criterio a la auditora",
+   "responsable": "Luis Manuel",
+   "apoyo": "Yolanda, Pablo",
+   "fecha": "2026-12-15",
+   "estadoInicial": "en_curso",
+   "entregable": "Respuesta escrita de la auditora",
+   "lealtad": "6B",
+   "nota": "Falta: auditor, último email, reunión 26/05/2026",
+   "carpeta": "plantillas",
+   "depende": []
+  },
+  {
+   "id": "A2",
+   "area": "A",
+   "titulo": "Pedir a Laura el convenio firmado del inmovilizado antes de su renuncia",
+   "responsable": "Pablo",
+   "apoyo": "Rafa",
+   "fecha": "2026-12-11",
+   "estadoInicial": "pendiente",
+   "entregable": "Convenio o respuesta de Laura",
+   "lealtad": "6B",
+   "nota": "Mateo recuerda que lo tenía ella",
+   "carpeta": "plantillas",
+   "depende": []
+  },
+  {
+   "id": "A3",
+   "area": "A",
+   "titulo": "Pedir 3 ofertas a auditores ROAC y contratar la auditoría 2026",
+   "responsable": "Luis Manuel",
+   "apoyo": "Yolanda",
+   "fecha": "2027-01-15",
+   "estadoInicial": "pendiente",
+   "entregable": "Carta de encargo firmada",
+   "lealtad": "Acceso",
+   "nota": "Ofertas antes del 18/12",
+   "carpeta": "plantillas",
+   "depende": []
+  },
+  {
+   "id": "A4",
+   "area": "A",
+   "titulo": "Regularizar el inmovilizado en el cierre 2026 según el criterio de la auditora",
+   "responsable": "Luis Manuel",
+   "apoyo": "Yolanda",
+   "fecha": "2027-02-28",
+   "estadoInicial": "pendiente",
+   "entregable": "Asiento + acuerdo de Junta",
+   "lealtad": "6B",
+   "nota": "",
+   "carpeta": "plantillas",
+   "depende": [
+    "A1"
+   ]
+  },
+  {
+   "id": "A5",
+   "area": "A",
+   "titulo": "Auditoría de las cuentas 2026",
+   "responsable": "Luis Manuel",
+   "apoyo": "Yolanda",
+   "fecha": "2027-05-31",
+   "estadoInicial": "pendiente",
+   "entregable": "Informe de auditoría",
+   "lealtad": "Acceso",
+   "nota": "",
+   "carpeta": "plantillas",
+   "depende": [
+    "A3"
+   ]
+  },
+  {
+   "id": "F1",
+   "area": "F",
+   "titulo": "Cerrar el tema de gastos personales: relación de cargos que suman los 1.032,61 € reintegrados y revisión de todos los gastos 2025-2026",
+   "responsable": "Yolanda",
+   "apoyo": "Luis Manuel, Pablo",
+   "fecha": "2027-01-31",
+   "estadoInicial": "en_curso",
+   "entregable": "Hoja de revisión firmada",
+   "lealtad": "5D · 6B",
+   "nota": "Justificante del reintegro ya archivado. Regla: nunca se mezclan gastos personales",
+   "carpeta": "plantillas",
+   "depende": []
+  },
+  {
+   "id": "F2",
+   "area": "F",
+   "titulo": "Completar justificantes: factura de Decathlon con NIF, verificar la prenda infantil y soporte de los 470,85 € (billete de Antía)",
+   "responsable": "Yolanda",
+   "apoyo": "Luis Manuel",
+   "fecha": "2026-12-15",
+   "estadoInicial": "pendiente",
+   "entregable": "Factura + nota de verificación + 3 justificantes",
+   "lealtad": "5D · 3E",
+   "nota": "Si la prenda no se verifica, se reintegra",
+   "carpeta": "plantillas",
+   "depende": []
+  },
+  {
+   "id": "F3",
+   "area": "F",
+   "titulo": "Cifras del Presupuesto 2027 y cuentas 2024-2025 listas para formular",
+   "responsable": "Yolanda",
+   "apoyo": "Luis Manuel, gestoría",
+   "fecha": "2026-12-14",
+   "estadoInicial": "pendiente",
+   "entregable": "Presupuesto + cuentas",
+   "lealtad": "6A · 9D",
+   "nota": "",
+   "carpeta": "plan",
+   "depende": []
+  },
+  {
+   "id": "F4",
+   "area": "F",
+   "titulo": "Nueva tarjeta y política de gastos en vigor desde el 1/1/2027",
+   "responsable": "Pablo",
+   "apoyo": "Yolanda",
+   "fecha": "2026-12-31",
+   "estadoInicial": "pendiente",
+   "entregable": "Tarjeta nueva + política firmada",
+   "lealtad": "5D",
+   "nota": "",
+   "carpeta": "plantillas",
+   "depende": []
+  },
+  {
+   "id": "F5",
+   "area": "F",
+   "titulo": "Modelo 182 y certificados de donación (Pablo, clínica, Alcamar)",
+   "responsable": "Yolanda",
+   "apoyo": "Luis Manuel, gestoría",
+   "fecha": "2027-01-31",
+   "estadoInicial": "pendiente",
+   "entregable": "Justificante del modelo 182",
+   "lealtad": "4A · 6E",
+   "nota": "Sin él, los donantes no desgravan",
+   "carpeta": "plantillas",
+   "depende": []
+  },
+  {
+   "id": "F6",
+   "area": "F",
+   "titulo": "Cierre contable 2026 por proyecto y por destino (misión, administración, captación)",
+   "responsable": "Yolanda",
+   "apoyo": "Luis Manuel, gestoría",
+   "fecha": "2027-02-28",
+   "estadoInicial": "pendiente",
+   "entregable": "Desglose financiero 2026",
+   "lealtad": "4A · 5A",
+   "nota": "Plantilla en 04 Plantillas",
+   "carpeta": "plantillas",
+   "depende": []
+  },
+  {
+   "id": "P1",
+   "area": "P",
+   "titulo": "Matronas por África: ficha del proyecto y primer informe con indicadores",
+   "responsable": "Cecilia",
+   "apoyo": "Rafa",
+   "fecha": "2027-01-31",
+   "estadoInicial": "pendiente",
+   "entregable": "Ficha + informe",
+   "lealtad": "2A · 2C",
+   "nota": "",
+   "carpeta": "plan",
+   "depende": []
+  },
+  {
+   "id": "P2",
+   "area": "P",
+   "titulo": "Arrancar el seguimiento mensual: primer informe de enero de cada proyecto",
+   "responsable": "Yolanda",
+   "apoyo": "Responsables locales",
+   "fecha": "2027-02-10",
+   "estadoInicial": "pendiente",
+   "entregable": "Informes mensuales",
+   "lealtad": "2C",
+   "nota": "",
+   "carpeta": "plan",
+   "depende": []
+  },
+  {
+   "id": "P3",
+   "area": "P",
+   "titulo": "Liquidación del Plan 2026 y del Presupuesto 2026",
+   "responsable": "Rafa",
+   "apoyo": "Yolanda, Luis Manuel",
+   "fecha": "2027-03-15",
+   "estadoInicial": "pendiente",
+   "entregable": "Hojas de liquidación",
+   "lealtad": "2B · 6A",
+   "nota": "",
+   "carpeta": "plan",
+   "depende": [
+    "G4"
+   ]
+  },
+  {
+   "id": "P4",
+   "area": "P",
+   "titulo": "Memoria de actividades 2026 y análisis de impacto 2024-2026",
+   "responsable": "Rafa",
+   "apoyo": "Yolanda",
+   "fecha": "2027-03-31",
+   "estadoInicial": "pendiente",
+   "entregable": "Memoria + documento de impacto",
+   "lealtad": "2C · 2D · 7A",
+   "nota": "Borrador de impacto en 04 Plantillas",
+   "carpeta": "plan",
+   "depende": []
+  },
+  {
+   "id": "C0",
+   "area": "C",
+   "titulo": "Libro de marca, logos y plantilla de documentos",
+   "responsable": "Rafa",
+   "apoyo": "",
+   "fecha": "2026-12-08",
+   "estadoInicial": "hecho",
+   "entregable": "Carpeta «Marca Holystic ProÁfrica»",
+   "lealtad": "",
+   "nota": "Pendiente que la Junta valide misión y valores",
+   "carpeta": "raiz",
+   "depende": []
+  },
+  {
+   "id": "C1",
+   "area": "C",
+   "titulo": "Web: Junta actual (7), políticas en PDF, partes vinculadas y relación con la clínica",
+   "responsable": "Rafa",
+   "apoyo": "Juan",
+   "fecha": "2027-01-31",
+   "estadoInicial": "pendiente",
+   "entregable": "Capturas de la web",
+   "lealtad": "7A · 7B · 9A",
+   "nota": "Ver Checklist web",
+   "carpeta": "web",
+   "depende": []
+  },
+  {
+   "id": "C2",
+   "area": "C",
+   "titulo": "Informar a los donantes de la pausa de los proyectos deportivos en Etiopía (Tigray)",
+   "responsable": "Juan",
+   "apoyo": "Luis Manuel",
+   "fecha": "2027-01-31",
+   "estadoInicial": "pendiente",
+   "entregable": "Newsletter enviada",
+   "lealtad": "7B · 7C",
+   "nota": "",
+   "carpeta": "web",
+   "depende": []
+  },
+  {
+   "id": "C3",
+   "area": "C",
+   "titulo": "Registro de voluntarios 2026: seguro y certificado de delitos sexuales",
+   "responsable": "Mateo",
+   "apoyo": "Yolanda",
+   "fecha": "2027-02-28",
+   "estadoInicial": "pendiente",
+   "entregable": "Registro + copias",
+   "lealtad": "8C",
+   "nota": "Responsable pendiente de confirmar (Mateo).",
+   "carpeta": "web",
+   "depende": []
+  },
+  {
+   "id": "C4",
+   "area": "C",
+   "titulo": "Publicar en la web la memoria y las cuentas auditadas 2026",
+   "responsable": "Rafa",
+   "apoyo": "Juan",
+   "fecha": "2027-07-15",
+   "estadoInicial": "pendiente",
+   "entregable": "Capturas",
+   "lealtad": "7A",
+   "nota": "",
+   "carpeta": "web",
+   "depende": [
+    "A5"
+   ]
+  },
+  {
+   "id": "I0",
+   "area": "I",
+   "titulo": "Preparar la documentación base: políticas, planes, plantillas y borradores de actas",
+   "responsable": "Rafa",
+   "apoyo": "",
+   "fecha": "2026-12-08",
+   "estadoInicial": "hecho",
+   "entregable": "Carpeta «Fundación Lealtad 2026»",
+   "lealtad": "",
+   "nota": "",
+   "carpeta": "raiz",
+   "depende": []
+  },
+  {
+   "id": "I1",
+   "area": "I",
+   "titulo": "Enviar a Rocío (Lealtad) el correo con el plan y el calendario, con Juan Pablo en copia",
+   "responsable": "Yolanda",
+   "apoyo": "Rafa",
+   "fecha": "2026-12-11",
+   "estadoInicial": "en_curso",
+   "entregable": "Correo + respuesta archivada",
+   "lealtad": "2A · 2B",
+   "nota": "Rafa pasó el borrador a Yolanda el 08/12. Confirmar si se ha enviado.",
+   "carpeta": "gestion",
+   "depende": []
+  },
+  {
+   "id": "I2",
+   "area": "I",
+   "titulo": "Firmar la declaración de asistencia de Cecilia: 29/09/2025, 04/02/2026 y 19/05/2026",
+   "responsable": "Rafa",
+   "apoyo": "Cecilia, Juan",
+   "fecha": "2026-12-14",
+   "estadoInicial": "en_curso",
+   "entregable": "Declaración firmada",
+   "lealtad": "3C",
+   "nota": "Fechas ya identificadas",
+   "carpeta": "actas",
+   "depende": []
+  },
+  {
+   "id": "I3",
+   "area": "I",
+   "titulo": "Decidir Ruta A o B con la respuesta de Lealtad",
+   "responsable": "Pablo",
+   "apoyo": "Rafa",
+   "fecha": "2027-01-15",
+   "estadoInicial": "pendiente",
+   "entregable": "Acuerdo comunicado",
+   "lealtad": "Estrategia",
+   "nota": "",
+   "carpeta": "gestion",
+   "depende": [
+    "I1"
+   ]
+  },
+  {
+   "id": "I4",
+   "area": "I",
+   "titulo": "RNA: inscribir las bajas de Iñaki y Laura",
+   "responsable": "Rafa",
+   "apoyo": "Pablo",
+   "fecha": "2027-01-15",
+   "estadoInicial": "pendiente",
+   "entregable": "Justificante de presentación",
+   "lealtad": "3A · 9D",
+   "nota": "Con certificado digital",
+   "carpeta": "gestion",
+   "depende": [
+    "G2",
+    "G4"
+   ]
+  },
+  {
+   "id": "I5",
+   "area": "I",
+   "titulo": "Interior: rendir cuentas y memorias 2024-2025 y confirmar por escrito que la DUP sigue vigente",
+   "responsable": "Rafa",
+   "apoyo": "Yolanda, Luis Manuel",
+   "fecha": "2027-02-15",
+   "estadoInicial": "pendiente",
+   "entregable": "Justificantes de presentación",
+   "lealtad": "9D",
+   "nota": "Urgente: la de 2025 venció el 30/06/2026",
+   "carpeta": "gestion",
+   "depende": []
+  },
+  {
+   "id": "I6",
+   "area": "I",
+   "titulo": "Informe anual del canal de denuncias 2026",
+   "responsable": "Rafa",
+   "apoyo": "",
+   "fecha": "2027-03-31",
+   "estadoInicial": "pendiente",
+   "entregable": "Informe",
+   "lealtad": "9A",
+   "nota": "",
+   "carpeta": "gestion",
+   "depende": [
+    "I11"
+   ]
+  },
+  {
+   "id": "I7",
+   "area": "I",
+   "titulo": "Interior: rendir cuentas auditadas y memoria 2026",
+   "responsable": "Rafa",
+   "apoyo": "Yolanda, Luis Manuel",
+   "fecha": "2027-06-30",
+   "estadoInicial": "pendiente",
+   "entregable": "Justificantes",
+   "lealtad": "9D",
+   "nota": "",
+   "carpeta": "gestion",
+   "depende": [
+    "A5"
+   ]
+  },
+  {
+   "id": "I8",
+   "area": "I",
+   "titulo": "Montar el expediente: índice maestro de evidencias + certificados AEAT y Seguridad Social",
+   "responsable": "Rafa",
+   "apoyo": "Yolanda, Pablo",
+   "fecha": "2027-07-31",
+   "estadoInicial": "pendiente",
+   "entregable": "Índice al 100 % + 2 certificados",
+   "lealtad": "9E",
+   "nota": "",
+   "carpeta": "evidencias",
+   "depende": []
+  },
+  {
+   "id": "I9",
+   "area": "I",
+   "titulo": "Solicitar el análisis a Fundación Lealtad (Ruta A)",
+   "responsable": "Pablo",
+   "apoyo": "Rafa",
+   "fecha": "2027-09-30",
+   "estadoInicial": "pendiente",
+   "entregable": "Solicitud enviada",
+   "lealtad": "Todos",
+   "nota": "Ruta B: marzo-abril 2028",
+   "carpeta": "gestion",
+   "depende": [
+    "I8",
+    "G8"
+   ]
+  },
+  {
+   "id": "G10",
+   "area": "G",
+   "titulo": "Revisar la nueva web y enviar 2-3 líneas de CV para la ficha de la Junta",
+   "responsable": "Todos",
+   "apoyo": "Rafa",
+   "fecha": "2026-12-15",
+   "estadoInicial": "pendiente",
+   "entregable": "CV breve de cada miembro",
+   "lealtad": "3A · 7A",
+   "nota": "Borrador en ong-holystic.vercel.app",
+   "carpeta": "web",
+   "depende": []
+  },
+  {
+   "id": "I10",
+   "area": "I",
+   "titulo": "Consulta escrita a Juan Pablo (abogado) sobre la legalización de la Junta y el RNA, con copia a Luis Manuel",
+   "responsable": "Rafa",
+   "apoyo": "Luis Manuel",
+   "fecha": "2026-12-14",
+   "estadoInicial": "pendiente",
+   "entregable": "Correo + respuesta archivada",
+   "lealtad": "3A · 9D",
+   "nota": "Acordado en la reunión del 08/12",
+   "carpeta": "gestion",
+   "depende": []
+  },
+  {
+   "id": "I11",
+   "area": "I",
+   "titulo": "Dar de alta el buzón canal@holysticproafrica.org con acceso para Yolanda y Juan Pablo",
+   "responsable": "Rafa",
+   "apoyo": "Yolanda",
+   "fecha": "2026-12-16",
+   "estadoInicial": "pendiente",
+   "entregable": "Buzón operativo (correo de prueba)",
+   "lealtad": "9A",
+   "nota": "En el proveedor de correo que gestiona info@",
+   "carpeta": "politicas",
+   "depende": []
+  },
+  {
+   "id": "I12",
+   "area": "I",
+   "titulo": "Confirmar con Juan Pablo que acepta ser gestor externo del canal de denuncias",
+   "responsable": "Rafa",
+   "apoyo": "Pablo",
+   "fecha": "2026-12-16",
+   "estadoInicial": "pendiente",
+   "entregable": "Aceptación por escrito",
+   "lealtad": "9A",
+   "nota": "El Acuerdo 4 del 17/12 le nombra",
+   "carpeta": "junta",
+   "depende": []
+  },
+  {
+   "id": "C5",
+   "area": "C",
+   "titulo": "Publicar el canal de denuncias y su procedimiento en la web",
+   "responsable": "Rafa",
+   "apoyo": "Yolanda",
+   "fecha": "2026-12-31",
+   "estadoInicial": "pendiente",
+   "entregable": "Captura de la página publicada",
+   "lealtad": "9A · 7A",
+   "nota": "Acuerdo 4 de la Junta del 17/12",
+   "carpeta": "web",
+   "depende": [
+    "I11",
+    "G4"
+   ]
+  },
+  {
+   "id": "C6",
+   "area": "C",
+   "titulo": "Publicar la nueva web en holysticproafrica.org (dominio) tras la revisión de la Junta",
+   "responsable": "Rafa",
+   "apoyo": "Juan",
+   "fecha": "2027-01-15",
+   "estadoInicial": "pendiente",
+   "entregable": "Web en el dominio",
+   "lealtad": "7A",
+   "nota": "",
+   "carpeta": "web",
+   "depende": [
+    "G10"
+   ]
+  },
+  {
+   "id": "F7",
+   "area": "F",
+   "titulo": "Activar Stripe para donaciones con tarjeta (puntual y cuota anual)",
+   "responsable": "Yolanda",
+   "apoyo": "Rafa",
+   "fecha": "2027-02-28",
+   "estadoInicial": "pendiente",
+   "entregable": "Enlaces de pago activos en la web",
+   "lealtad": "5A",
+   "nota": "",
+   "carpeta": "web",
+   "depende": []
+  }
+ ]
+}
