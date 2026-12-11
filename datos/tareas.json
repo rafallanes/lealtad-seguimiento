@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "personas": [
     "Pablo",
     "Luis Manuel",
@@ -384,7 +384,7 @@
       "estadoInicial": "pendiente",
       "entregable": "Presupuesto + cuentas",
       "lealtad": "6A · 9D",
-      "nota": "",
+      "nota": "Incluir la auditoría como coste fijo anual: con el Sello es obligatoria cada año",
       "carpeta": "plan",
       "depende": []
     },
@@ -638,14 +638,14 @@
     {
       "id": "I5",
       "area": "I",
-      "titulo": "Interior: rendir cuentas y memorias 2024-2025 y confirmar por escrito que la DUP sigue vigente",
+      "titulo": "Interior: rendir las cuentas 2025 (tras la Asamblea) y aclarar el certificado de 2024; confirmar por escrito que la DUP sigue vigente",
       "responsable": "Rafa",
       "apoyo": "Yolanda, Luis Manuel",
       "fecha": "2027-02-15",
       "estadoInicial": "pendiente",
       "entregable": "Justificantes de presentación",
       "lealtad": "9D",
-      "nota": "Urgente: la de 2025 venció el 30/06/2026",
+      "nota": "2024: rendida el 20/05/2025 por la gestoría anterior (registro REGAGE25e00042963895); el certificado que la acompaña cita una Asamblea de 31/03/2025 de la que no consta acta, y hay que aclararlo. 2025: Contax preparó el modelo en agosto y no se ha presentado. No firmar certificados de Asamblea sin acta que los respalde. Consultar a Juan Pablo",
       "carpeta": "gestion",
       "depende": []
     },
@@ -769,6 +769,34 @@
       "depende": []
     },
     {
+      "id": "I13",
+      "area": "I",
+      "titulo": "Responder a Rocío (Lealtad): calendario de cuentas y rendición a Interior, y ofrecer las cuentas 2024-2025 para adelantar 4A, 4B y 6B",
+      "responsable": "Yolanda",
+      "apoyo": "Rafa",
+      "fecha": "2026-12-18",
+      "estadoInicial": "pendiente",
+      "entregable": "Correo enviado",
+      "lealtad": "Acceso · 4A · 4B · 6B",
+      "nota": "Borrador en el correo de Rafa a Yolanda",
+      "carpeta": "gestion",
+      "depende": []
+    },
+    {
+      "id": "I14",
+      "area": "I",
+      "titulo": "Tabla del Diagnóstico: cada subprincipio incumplido, la pauta de Lealtad y nuestra evidencia",
+      "responsable": "Rafa",
+      "apoyo": "Yolanda",
+      "fecha": "2027-03-31",
+      "estadoInicial": "pendiente",
+      "entregable": "Tabla con enlaces a las evidencias",
+      "lealtad": "Todos",
+      "nota": "Rocío pide revisarlo antes de firmar el acuerdo de análisis",
+      "carpeta": "gestion",
+      "depende": []
+    },
+    {
       "id": "C5",
       "area": "C",
       "titulo": "Activar el canal de denuncias en la web y comprobar que se ve en el pie y en Transparencia",
@@ -846,6 +874,22 @@
       "nota": "",
       "carpeta": "web",
       "depende": []
+    },
+    {
+      "id": "F8",
+      "area": "F",
+      "titulo": "Calcular la concentración de financiación (Pablo + clínica + Alcamar sobre el total) con 2024 y 2025 y enviar las cuentas aprobadas a Lealtad",
+      "responsable": "Luis Manuel",
+      "apoyo": "Yolanda, Rafa",
+      "fecha": "2027-02-15",
+      "estadoInicial": "pendiente",
+      "entregable": "Cuadro de ingresos por financiador + correo a Lealtad",
+      "lealtad": "4A · 4B · 6B",
+      "nota": "Si un financiador pesa demasiado, hay que saberlo antes de planificar la captación de 2027",
+      "carpeta": "plan",
+      "depende": [
+        "G6"
+      ]
     }
   ],
   "hojaUrl": "https://docs.google.com/spreadsheets/d/1a5Eg10VdDFJmGq-1Y-Irr2BVqOcMAClIPBI1M1-cKNw/edit"
