@@ -50,6 +50,34 @@ El plan está en `datos/tareas.json`. Se puede editar en GitHub con el lápiz. A
 
 Si cambian las personas, actualiza `personas` en el JSON **y** la constante `PERSONAS` en `public/app.js`.
 
+## Conexión con la hoja de Google (la hoja manda)
+
+Panel y hoja «01 Plan de acción (por áreas)» están sincronizados en los dos sentidos:
+lo que se marca en el panel se escribe en la hoja, y lo que se cambia en la hoja aparece en el panel
+(se relee como mucho cada 20 s y el panel se refresca solo cada minuto). Netlify Blobs solo guarda el
+historial de cambios y una copia de la última lectura por si la hoja no responde (en ese caso se puede
+consultar pero no guardar).
+
+Instalación, una vez:
+
+1. En la hoja: **Extensiones › Apps Script**, borra lo que haya y pega `hoja/Codigo.gs`.
+2. Cambia `CLAVE` por una frase larga (16+ caracteres) que no esté en ningún otro sitio. Guarda.
+3. **Implementar › Nueva implementación › Aplicación web**. Ejecutar como: *yo*. Quién tiene acceso: *cualquier usuario*. Autoriza los permisos.
+4. En Netlify, *Environment variables*: `HOJA_URL` = la URL de la aplicación web (acaba en `/exec`) y `HOJA_CLAVE` = la misma clave. Ambas como secretas. Luego *Trigger deploy*.
+5. Entra en el panel como Rafa y pulsa **Unificar panel y hoja** (una sola vez). Reescribe la pestaña
+   «Plan de acción» con todas las tareas y añade las columnas Prueba, Último comentario, Actualizado por,
+   Actualizado, Carpeta y Depende de. Si la hoja tenía una tarea más avanzada que el panel, gana la hoja;
+   las tareas que solo estaban en la hoja se conservan. Rehace también «Por persona» (con fórmulas) e «Hitos».
+
+Después de unificar:
+- Las tareas se añaden, quitan o corrigen **en la hoja** (Nº con letra de área + número: G11, C9…), no en `datos/tareas.json`.
+- `datos/tareas.json` sigue mandando en personas, áreas, roles y carpetas de Drive.
+- Si cambias el código del Apps Script: *Implementar › Gestionar implementaciones › editar › Nueva versión* (la URL no cambia).
+- Sin `HOJA_URL`/`HOJA_CLAVE` el panel vuelve a funcionar solo, como antes.
+
+Probar en local con una hoja simulada (ejecuta el Apps Script real en memoria):
+`HOJA_SIMULADA=1 CODIGO_ACCESO=prueba node tools/servidor-local.mjs`
+
 ## Enlaces a Drive
 
 Cada tarea enlaza a su carpeta de «Fundación Lealtad 2026». Para que los enlaces funcionen, la carpeta raíz tiene que estar compartida con todos los miembros de la Junta.

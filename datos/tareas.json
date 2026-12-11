@@ -146,10 +146,10 @@
       "responsable": "Rafa",
       "apoyo": "",
       "fecha": "2026-12-10",
-      "estadoInicial": "en_curso",
+      "estadoInicial": "hecho",
       "entregable": "Correo + invitación a los 9 miembros",
       "lealtad": "3C",
-      "nota": "Borrador en Gmail con el PDF. Falta: evento de Meet e invitación, compartir la carpeta y enviar.",
+      "nota": "Enviada el 11/12/2026",
       "carpeta": "junta",
       "depende": []
     },
@@ -523,10 +523,10 @@
       "responsable": "Juan",
       "apoyo": "Luis Manuel",
       "fecha": "2027-01-31",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "hecho",
       "entregable": "Newsletter enviada",
       "lealtad": "7B · 7C",
-      "nota": "",
+      "nota": "No aplica: los proyectos no se llegaron a pausar y la escuela de basket sigue activa",
       "carpeta": "web",
       "depende": []
     },
@@ -581,10 +581,10 @@
       "responsable": "Yolanda",
       "apoyo": "Rafa",
       "fecha": "2026-12-11",
-      "estadoInicial": "en_curso",
+      "estadoInicial": "hecho",
       "entregable": "Correo + respuesta archivada",
       "lealtad": "2A · 2B",
-      "nota": "Rafa pasó el borrador a Yolanda el 08/12. Confirmar si se ha enviado.",
+      "nota": "Enviado el 11/12/2026",
       "carpeta": "gestion",
       "depende": []
     },
@@ -849,5 +849,6 @@
       "carpeta": "web",
       "depende": []
     }
-  ]
+  ],
+  "hojaUrl": "https://docs.google.com/spreadsheets/d/1a5Eg10VdDFJmGq-1Y-Irr2BVqOcMAClIPBI1M1-cKNw/edit"
 }

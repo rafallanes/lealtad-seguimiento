@@ -44,6 +44,36 @@ async function cargar() {
   D = await api('datos');
   pintarTodo();
 }
+// Con la hoja conectada, se refresca sola cada minuto (si no estás editando una ficha)
+setInterval(async () => {
+  if (!D || document.hidden || $('#ficha').open || $('#app').hidden || D.hoja?.estado === 'desactivada') return;
+  try { D = await api('datos'); pintarTodo(); } catch { /* se reintenta en el siguiente ciclo */ }
+}, 60000);
+
+/* ---------- Conexión con la hoja de cálculo ---------- */
+function pintarHoja() {
+  const c = $('#hoja-estado'), h = D.hoja || { estado: 'desactivada' }, url = D.hojaUrl;
+  const enlace = url ? ` <a href="${esc(url)}" target="_blank" rel="noopener">Abrir la hoja</a>` : '';
+  const hora = h.leido ? ' · leída a las ' + new Date(h.leido).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' }) : '';
+  c.className = 'hoja-estado';
+  if (h.estado === 'ok') c.innerHTML = `<span class="punto punto--ok"></span>Sincronizado con la hoja del plan${hora}.${enlace}`;
+  else if (h.estado === 'sin_conexion') { c.classList.add('hoja-estado--alerta'); c.innerHTML = `<span class="punto punto--mal"></span>Sin conexión con la hoja: ves la última copia${hora} y no se puede guardar hasta que vuelva.${enlace}`; }
+  else if (h.estado === 'sin_unificar') {
+    c.classList.add('hoja-estado--alerta');
+    c.innerHTML = `<span class="punto punto--mal"></span>La hoja está conectada pero aún no unificada: el panel sigue con sus propios datos.${enlace}` +
+      (yo === 'Rafa' ? ` <button type="button" class="boton boton--pequeno" id="unificar">Unificar panel y hoja</button>` : ' Rafa tiene que unificarla.');
+  } else { c.hidden = true; return; }
+  c.hidden = false;
+  $('#unificar')?.addEventListener('click', unificar);
+}
+async function unificar() {
+  if (!confirm('Se reescribirá la pestaña «Plan de acción» con las 48+ tareas del panel. Si la hoja tenía una tarea marcada como hecha, se respeta. ¿Seguimos?')) return;
+  const b = $('#unificar'); b.disabled = true; b.textContent = 'Unificando…';
+  try {
+    const r = await api('migrar', { method: 'POST', body: JSON.stringify({ por: yo }) });
+    await cargar(); avisar(`Hoja unificada: ${r.tareas} tareas`);
+  } catch (err) { alert(err.message); b.disabled = false; b.textContent = 'Unificar panel y hoja'; }
+}
 
 /* ---------- Acceso ---------- */
 function mostrarAcceso(msg = '') {
@@ -78,7 +108,7 @@ function verVista(v) {
 
 /* ---------- Pintado ---------- */
 function pintarTodo() {
-  pintarFiltros(); pintarKpis(); pintarTareas(); pintarColgadas(); pintarMapa(); pintarLealtad(); pintarInforme();
+  pintarHoja(); pintarFiltros(); pintarKpis(); pintarTareas(); pintarColgadas(); pintarMapa(); pintarLealtad(); pintarInforme();
 }
 function pintarFiltros() {
   const r = $('#f-resp');
@@ -303,7 +333,7 @@ $('#ed-guardar').addEventListener('click', async () => {
   try {
     const r = await api('editar', { method: 'POST', body: JSON.stringify({ id: abiertaId, por: yo, campos }) });
     D.estados[abiertaId] = r.estado;
-    D.tareas = D.tareas.map((t) => (t.id === abiertaId ? r.tarea : t));
+    if (r.tarea) D.tareas = D.tareas.map((t) => (t.id === abiertaId ? r.tarea : t));
     pintarTodo(); abrirFicha(abiertaId); avisar(`${abiertaId} corregida`);
   } catch (err) {
     if (err.status === 401) return mostrarAcceso('El código ha cambiado: vuelve a entrar.');

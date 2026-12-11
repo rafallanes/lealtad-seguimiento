@@ -192,3 +192,11 @@ main { padding: 1.25rem; max-width: 1200px; margin: 0 auto; }
 .plazos__agrupar { margin-left: auto; }
 @media (max-width: 700px) { .plazos__agrupar { margin-left: 0; } }
 .grupo--vencidas h2 { color: var(--rojo); }
+
+/* Conexión con la hoja */
+.hoja-estado { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; font-size: .85rem; color: var(--barro); padding: 0 1.25rem .5rem; margin-top: -.4rem; }
+.hoja-estado--alerta { background: var(--ambar-claro); color: var(--tierra); border-radius: 8px; padding: .45rem .7rem; margin: 0 1.25rem .6rem; }
+.hoja-estado .punto { width: .55rem; height: .55rem; border-radius: 50%; display: inline-block; }
+.punto--ok { background: var(--verde); }
+.punto--mal { background: var(--ambar); }
+.boton--pequeno { padding: .25rem .8rem; font-size: .85rem; }
