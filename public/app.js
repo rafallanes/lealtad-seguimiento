@@ -103,12 +103,12 @@ $$('.pestanas button').forEach((b) => b.addEventListener('click', () => verVista
 function verVista(v) {
   $$('.pestanas button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.vista === v)));
   $$('[data-panel]').forEach((p) => (p.hidden = p.dataset.panel !== v));
-  location.hash = v;
+  history.replaceState(null, '', '#' + v); // sin saltar al elemento con ese id
 }
 
 /* ---------- Pintado ---------- */
 function pintarTodo() {
-  pintarHoja(); pintarFiltros(); pintarKpis(); pintarTareas(); pintarColgadas(); pintarMapa(); pintarLealtad(); pintarInforme();
+  pintarHoja(); pintarFiltros(); pintarKpis(); pintarTareas(); pintarColgadas(); pintarLinea(); pintarMapa(); pintarLealtad(); pintarInforme();
 }
 function pintarFiltros() {
   const r = $('#f-resp');
@@ -245,6 +245,53 @@ function pintarColgadas() {
 }
 
 /* ---------- Mapa ---------- */
+/* ---------- Línea del tiempo ---------- */
+function pintarLinea() {
+  if (!D.hitos.length) return;
+  const h0 = hoy(), DIA_MS = DIA;
+  const inicio = new Date(Math.min(h0, fechaDe(D.hitos[0].fecha))); inicio.setDate(1);
+  const fin = fechaDe(D.hitos[D.hitos.length - 1].fecha); fin.setDate(fin.getDate() + 25);
+  const pos = (f) => Math.max(0, Math.min(100, ((f - inicio) / (fin - inicio)) * 100)).toFixed(2) + '%';
+  const ph = proximoHito();
+  // Meses
+  const meses = []; const m = new Date(inicio);
+  while (m <= fin) { meses.push(new Date(m)); m.setMonth(m.getMonth() + 1); }
+  const htmlMeses = meses.map((x) => `<div class="lt-mes" style="left:${pos(x)}">${x.toLocaleDateString('es-ES', { month: 'short' })}${x.getMonth() === 0 ? ' <b>' + x.getFullYear() + '</b>' : ''}</div>`).join('');
+  const htmlHitos = D.hitos.map((h, i) => {
+    const d = dias(h.fecha), cls = d < 0 ? 'lt-hito--pasado' : h === ph ? 'lt-hito--proximo' : '';
+    return `<button type="button" class="lt-hito ${cls} ${i % 2 ? 'lt-hito--abajo' : ''}" data-hito="${i}" style="left:${pos(fechaDe(h.fecha))}" title="${esc(h.detalle)}">
+      <span class="lt-hito__punto"></span><span class="lt-hito__texto"><b>${esc(h.nombre)}</b><small>${fmt(h.fecha, { day: 'numeric', month: 'short' })}${d >= 0 ? ' · ' + (d === 0 ? 'hoy' : 'en ' + nd(d)) : ''}</small></span></button>`;
+  }).join('');
+  const abiertas = D.tareas.filter(abierta);
+  // Las tareas del mismo día (o casi) se apilan para que todas se puedan pulsar
+  const ocupado = {};
+  const htmlTareas = abiertas.sort((a, b) => a.fecha.localeCompare(b.fecha)).map((t) => {
+    const x = pos(fechaDe(t.fecha)), col = Math.round(parseFloat(x) / 1.1);
+    const k = ocupado[col] = (ocupado[col] ?? -1) + 1;
+    return `<span class="lt-tarea lt-tarea--${vencida(t) ? 'vencida' : estadoDe(t)}" data-abrir="${t.id}" style="left:${x};top:${k * 11}px" title="${t.id} · ${fmt(t.fecha)} · ${esc(t.responsable)}: ${esc(t.titulo)}"></span>`;
+  }).join('');
+  const alto = Math.max(...Object.values(ocupado), 0) * 11 + 12;
+  $('#linea').innerHTML = `<div class="lt-eje"><div class="lt-pasado" style="width:${pos(h0)}"></div></div>${htmlMeses}<div class="lt-hoy" style="left:${pos(h0)}"><span>hoy</span></div>${htmlHitos}<div class="lt-tareas" style="height:${alto}px"><span class="lt-tareas__rotulo">Tareas abiertas</span>${htmlTareas}</div>`;
+  $('#linea').style.height = 250 + alto + 'px';
+
+  // Tarjetas por hito: lo que vence entre el hito anterior y este
+  const grupos = D.hitos.map((h, i) => ({ h, i, desde: i ? D.hitos[i - 1].fecha : '0000', hasta: h.fecha }));
+  const tarjeta = ({ h, i, desde, hasta }) => {
+    const ts = D.tareas.filter((t) => t.fecha > desde && t.fecha <= hasta).sort((a, b) => a.fecha.localeCompare(b.fecha));
+    const hechas = ts.filter((t) => !abierta(t)).length, venc = ts.filter(vencida).length, pct = ts.length ? Math.round((hechas / ts.length) * 100) : 100;
+    const d = dias(h.fecha), pasado = d < 0;
+    const lista = ts.filter(abierta).map((t) => `<li data-abrir="${t.id}" class="${vencida(t) ? 'vencida' : ''}"><span class="etiqueta">${t.id}</span> <b>${fmt(t.fecha)}</b> · ${esc(t.responsable)} · ${esc(t.titulo)}</li>`).join('');
+    return `<details class="lt-tarjeta ${h === ph ? 'lt-tarjeta--proximo' : ''} ${pasado ? 'lt-tarjeta--pasado' : ''}" id="hito-${i}" ${h === ph || (!pasado && i <= D.hitos.indexOf(ph) + 1) ? 'open' : ''}>
+      <summary><span class="lt-tarjeta__fecha">${fmt(h.fecha, { day: 'numeric', month: 'short', year: 'numeric' })}</span>
+        <span class="lt-tarjeta__nombre"><b>${esc(h.nombre)}</b><small>${esc(h.detalle)}</small></span>
+        <span class="lt-tarjeta__estado">${pasado ? 'pasado' : d === 0 ? 'hoy' : 'en ' + nd(d)}${venc ? ` · <em>${venc} vencida${venc > 1 ? 's' : ''}</em>` : ''}</span>
+        <span class="lt-tarjeta__barra" title="${hechas} de ${ts.length} hechas"><i style="width:${pct}%"></i></span><span class="lt-tarjeta__pct">${hechas}/${ts.length}</span></summary>
+      ${lista ? `<ul>${lista}</ul>` : '<p class="vacio">Todo lo previsto para este hito está hecho.</p>'}</details>`;
+  };
+  const despues = D.tareas.filter((t) => t.fecha > D.hitos[D.hitos.length - 1].fecha && abierta(t));
+  $('#linea-hitos').innerHTML = grupos.map(tarjeta).join('') +
+    (despues.length ? `<details class="lt-tarjeta"><summary><span class="lt-tarjeta__fecha">Después</span><span class="lt-tarjeta__nombre"><b>Tras la solicitud</b><small>Lo que sigue en marcha</small></span><span class="lt-tarjeta__estado"></span><span></span><span class="lt-tarjeta__pct">${despues.length}</span></summary><ul>${despues.map((t) => `<li data-abrir="${t.id}"><span class="etiqueta">${t.id}</span> <b>${fmt(t.fecha)}</b> · ${esc(t.responsable)} · ${esc(t.titulo)}</li>`).join('')}</ul></details>` : '');
+}
 function pintarMapa() {
   const ph = proximoHito();
   $('#hitos').innerHTML = D.hitos.map((h) => {
@@ -280,6 +327,8 @@ function pintarLealtad() {
 /* ---------- Ficha de tarea ---------- */
 let abiertaId = null;
 document.addEventListener('click', (e) => {
+  const ht = e.target.closest('[data-hito]');
+  if (ht) { const c = $('#hito-' + ht.dataset.hito); c.open = true; c.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
   const a = e.target.closest('[data-abrir]'); if (a) return abrirFicha(a.dataset.abrir);
   const c = e.target.closest('[data-check]'); if (c) {
     const t = tarea(c.dataset.check);

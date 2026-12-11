@@ -44,6 +44,7 @@
       <div class="kpis" id="kpis"></div>
       <nav class="pestanas" role="tablist" aria-label="Vistas">
         <button role="tab" data-vista="tareas" aria-selected="true">Tareas</button>
+        <button role="tab" data-vista="linea">Línea del tiempo</button>
         <button role="tab" data-vista="colgadas">Colgadas <span class="contador" id="n-colgadas"></span></button>
         <button role="tab" data-vista="mapa">Mapa</button>
         <button role="tab" data-vista="lealtad">Por subprincipio</button>
@@ -91,6 +92,13 @@
       <section data-panel="colgadas" hidden>
         <p class="intro">Lo que no puede quedarse colgado: tareas vencidas, sin un responsable concreto, bloqueadas o que vencen en 7 días y siguen sin empezar.</p>
         <div id="lista-colgadas"></div>
+      </section>
+
+      <!-- LÍNEA DEL TIEMPO -->
+      <section data-panel="linea" hidden>
+        <p class="intro">Los hitos que importan, a escala real de tiempo, y lo que falta para llegar a cada uno. Los puntos de abajo son las tareas abiertas: rojo, vencida; ámbar, en curso. Pulsa un punto o una tarea para ver el detalle.</p>
+        <div class="linea-marco"><div id="linea" class="linea"></div></div>
+        <div id="linea-hitos" class="linea-hitos"></div>
       </section>
 
       <!-- MAPA -->

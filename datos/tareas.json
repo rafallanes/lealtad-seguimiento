@@ -56,7 +56,7 @@
     {
       "fecha": "2026-12-17",
       "nombre": "Junta Directiva",
-      "detalle": "Renuncias, políticas, Plan 2027"
+      "detalle": "Asistencia y composición, políticas, Plan 2027"
     },
     {
       "fecha": "2027-01-21",
@@ -156,14 +156,14 @@
     {
       "id": "G2",
       "area": "G",
-      "titulo": "Hablar con Iñaki y Laura: que asistan el 17/12 y entreguen su carta de renuncia",
+      "titulo": "Revisar con las actas la asistencia mínima anual de cada miembro y gestionar en privado las renuncias que procedan",
       "responsable": "Pablo",
       "apoyo": "Rafa",
       "fecha": "2026-12-11",
       "estadoInicial": "pendiente",
-      "entregable": "2 cartas de renuncia",
+      "entregable": "Cartas de renuncia firmadas, si las hay",
       "lealtad": "3A · 3C",
-      "nota": "En privado, no en el chat del grupo",
+      "nota": "En privado. No se nombra a nadie en correos de grupo ni en documentos compartidos antes de la Junta",
       "carpeta": "junta",
       "depende": []
     },
@@ -184,7 +184,7 @@
     {
       "id": "G4",
       "area": "G",
-      "titulo": "Celebrar la Junta del 17/12: actas y diligencias, renuncias, políticas, Plan y Presupuesto 2027, convocar Asamblea, declaraciones de vínculos",
+      "titulo": "Celebrar la Junta del 17/12: actas y diligencias, asistencia mínima y composición, políticas, Plan y Presupuesto 2027, convocar Asamblea, declaraciones de vínculos",
       "responsable": "Pablo",
       "apoyo": "Rafa",
       "fecha": "2026-12-17",
@@ -289,14 +289,14 @@
     {
       "id": "A2",
       "area": "A",
-      "titulo": "Pedir a Laura el convenio firmado del inmovilizado antes de su renuncia",
+      "titulo": "Recuperar el convenio firmado del inmovilizado de quien lo custodia",
       "responsable": "Pablo",
       "apoyo": "Rafa",
       "fecha": "2026-12-11",
       "estadoInicial": "pendiente",
-      "entregable": "Convenio o respuesta de Laura",
+      "entregable": "Convenio o respuesta por escrito",
       "lealtad": "6B",
-      "nota": "Mateo recuerda que lo tenía ella",
+      "nota": "Pablo sabe a quién pedirlo; hacerlo en la misma conversación privada de G2",
       "carpeta": "plantillas",
       "depende": []
     },
@@ -621,7 +621,7 @@
     {
       "id": "I4",
       "area": "I",
-      "titulo": "RNA: inscribir las bajas de Iñaki y Laura",
+      "titulo": "RNA: inscribir la composición de la Junta resultante del 17/12",
       "responsable": "Rafa",
       "apoyo": "Pablo",
       "fecha": "2027-01-15",
@@ -715,14 +715,14 @@
     {
       "id": "G10",
       "area": "G",
-      "titulo": "Revisar la nueva web y enviar 2-3 líneas de CV para la ficha de la Junta",
+      "titulo": "Enviar 2-3 líneas de CV para la ficha de la Junta en la web (no urgente, después de la Junta)",
       "responsable": "Todos",
       "apoyo": "Rafa",
-      "fecha": "2026-12-15",
+      "fecha": "2027-01-15",
       "estadoInicial": "pendiente",
       "entregable": "CV breve de cada miembro",
       "lealtad": "3A · 7A",
-      "nota": "Borrador en ong-holystic.vercel.app",
+      "nota": "Pospuesta: antes de la Junta hay temas más importantes. La web se publica sin CV y se completan después",
       "carpeta": "web",
       "depende": []
     },
@@ -733,10 +733,10 @@
       "responsable": "Rafa",
       "apoyo": "Luis Manuel",
       "fecha": "2026-12-14",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "en_curso",
       "entregable": "Correo + respuesta archivada",
       "lealtad": "3A · 9D",
-      "nota": "Acordado en la reunión del 08/12",
+      "nota": "Enviada el 11/12/2026 (un solo correo con I12 y la revisión del procedimiento del canal); falta archivar la respuesta",
       "carpeta": "gestion",
       "depende": []
     },
@@ -761,10 +761,10 @@
       "responsable": "Rafa",
       "apoyo": "Pablo",
       "fecha": "2026-12-16",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "en_curso",
       "entregable": "Aceptación por escrito",
       "lealtad": "9A",
-      "nota": "El Acuerdo 4 del 17/12 le nombra",
+      "nota": "Propuesta enviada el 11/12/2026; falta su aceptación por escrito. El Acuerdo 4 del 17/12 le nombra",
       "carpeta": "junta",
       "depende": []
     },
@@ -799,9 +799,7 @@
       "lealtad": "7A",
       "nota": "Adelantada: el canal tiene que verse en holysticproafrica.org antes del 31/12. Mantener las redirecciones de las URL antiguas.",
       "carpeta": "web",
-      "depende": [
-        "G10"
-      ]
+      "depende": []
     },
     {
       "id": "C7",
