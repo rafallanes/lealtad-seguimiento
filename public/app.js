@@ -1,6 +1,6 @@
 const nd = (n) => `${n} ${n === 1 ? 'día' : 'días'}`;
 // Seguimiento del plan de acción Fundación Lealtad · Holystic ProÁfrica
-const PERSONAS = ['Pablo', 'Luis Manuel', 'Rafa', 'Mateo', 'Yolanda', 'Juan', 'Cecilia'];
+const PERSONAS = ['Pablo', 'Luis Manuel', 'Rafa', 'Mateo', 'Yolanda', 'Juan', 'Cecilia', 'Jon'];
 const NOMBRE_ESTADO = { pendiente: 'Pendiente', en_curso: 'En curso', bloqueado: 'Bloqueada', hecho: 'Hecha' };
 const DIA = 86400000;
 
@@ -27,7 +27,8 @@ const vencida = (t) => abierta(t) && dias(t.fecha) < 0;
 const tarea = (id) => D.tareas.find((t) => t.id === id);
 const dependientes = (t) => D.tareas.filter((x) => (x.depende || []).includes(t.id));
 const bloqueadaPor = (t) => (t.depende || []).map(tarea).filter((x) => x && abierta(x));
-const esDe = (t, p) => t.responsable === p || t.responsable === 'Todos' || (t.apoyo || '').split(/,\s*/).includes(p);
+const FUERA_DE_JUNTA = ['Jon']; // colaboradores que no son miembros: «Todos» no les incluye
+const esDe = (t, p) => t.responsable === p || (t.responsable === 'Todos' && !FUERA_DE_JUNTA.includes(p)) || (t.apoyo || '').split(/,\s*/).includes(p);
 const proximoHito = () => D.hitos.find((h) => dias(h.fecha) >= 0);
 // La tarea afecta al hito si vence antes que él
 const hitoDe = (t) => D.hitos.find((h) => h.fecha >= t.fecha);

@@ -7,7 +7,8 @@
     "Mateo",
     "Yolanda",
     "Juan",
-    "Cecilia"
+    "Cecilia",
+    "Jon"
   ],
   "roles": {
     "Pablo": "Presidente · Relaciones públicas, eventos y coordinación con miembros y asociados",
@@ -16,7 +17,8 @@
     "Mateo": "Tesorero · Voluntariado (pendiente de confirmar)",
     "Yolanda": "Vocal · Área financiera, transparencia y seguimiento mensual de proyectos",
     "Juan": "Vocal · Comunicación y notas de prensa",
-    "Cecilia": "Vocal · Matronas y prevención"
+    "Cecilia": "Vocal · Matronas y prevención",
+    "Jon": "Responsable IT · Web técnica, correo y dominio"
   },
   "areas": [
     {
@@ -651,13 +653,13 @@
       "id": "I6",
       "area": "I",
       "titulo": "Informe anual del canal de denuncias 2026",
-      "responsable": "Rafa",
-      "apoyo": "",
+      "responsable": "Yolanda",
+      "apoyo": "Rafa",
       "fecha": "2027-03-31",
       "estadoInicial": "pendiente",
       "entregable": "Informe",
       "lealtad": "9A",
-      "nota": "",
+      "nota": "Lo presenta la Responsable del Sistema (Acuerdo 4)",
       "carpeta": "gestion",
       "depende": [
         "I11"
@@ -741,14 +743,14 @@
     {
       "id": "I11",
       "area": "I",
-      "titulo": "Crear los buzones canal@ (solo Yolanda) y canal-externo@ (solo Juan Pablo) y configurar el envío del formulario en Vercel",
-      "responsable": "Rafa",
-      "apoyo": "Yolanda",
+      "titulo": "Crear los buzones canal@ (solo Yolanda) y canal-externo@ (solo Juan Pablo) y la cuenta que envía los correos del formulario",
+      "responsable": "Jon",
+      "apoyo": "Rafa",
       "fecha": "2026-12-16",
       "estadoInicial": "pendiente",
-      "entregable": "Prueba de envío a cada buzón",
+      "entregable": "Buzones creados y credenciales en Vercel",
       "lealtad": "9A",
-      "nota": "Pasos en PENDIENTES.md del repo de la web",
+      "nota": "Pasos en PENDIENTES.md del repo de la web. Nadie más que el titular debe poder leer cada buzón.",
       "carpeta": "politicas",
       "depende": []
     },
@@ -769,17 +771,19 @@
     {
       "id": "C5",
       "area": "C",
-      "titulo": "Publicar el canal de denuncias y su procedimiento en la web",
-      "responsable": "Rafa",
-      "apoyo": "Yolanda",
+      "titulo": "Activar el canal de denuncias en la web y comprobar que se ve en el pie y en Transparencia",
+      "responsable": "Jon",
+      "apoyo": "Rafa",
       "fecha": "2026-12-31",
       "estadoInicial": "pendiente",
       "entregable": "Captura de la página publicada",
       "lealtad": "9A · 7A",
-      "nota": "Página hecha en la web; falta activarla (canal.activo) tras el acuerdo 4",
+      "nota": "Cambiar canal.activo a true solo tras el Acuerdo 4 del 17/12",
       "carpeta": "web",
       "depende": [
         "I11",
+        "C7",
+        "C8",
         "G4"
       ]
     },
@@ -787,16 +791,48 @@
       "id": "C6",
       "area": "C",
       "titulo": "Publicar la nueva web en holysticproafrica.org (dominio) tras la revisión de la Junta",
-      "responsable": "Rafa",
-      "apoyo": "Juan",
-      "fecha": "2027-01-15",
+      "responsable": "Jon",
+      "apoyo": "Rafa, Juan",
+      "fecha": "2026-12-30",
       "estadoInicial": "pendiente",
       "entregable": "Web en el dominio",
       "lealtad": "7A",
-      "nota": "",
+      "nota": "Adelantada: el canal tiene que verse en holysticproafrica.org antes del 31/12. Mantener las redirecciones de las URL antiguas.",
       "carpeta": "web",
       "depende": [
         "G10"
+      ]
+    },
+    {
+      "id": "C7",
+      "area": "C",
+      "titulo": "Subir a la web el PDF del procedimiento del canal de denuncias aprobado",
+      "responsable": "Jon",
+      "apoyo": "Rafa",
+      "fecha": "2026-12-22",
+      "estadoInicial": "pendiente",
+      "entregable": "Enlace al PDF en la página del canal",
+      "lealtad": "9A · 7A",
+      "nota": "Rafa le pasa la versión aprobada el 17/12",
+      "carpeta": "politicas",
+      "depende": [
+        "G4"
+      ]
+    },
+    {
+      "id": "C8",
+      "area": "C",
+      "titulo": "Probar el formulario del canal: una comunicación anónima a cada buzón y otra con contacto",
+      "responsable": "Jon",
+      "apoyo": "Yolanda",
+      "fecha": "2026-12-23",
+      "estadoInicial": "pendiente",
+      "entregable": "Capturas de los correos recibidos en cada buzón",
+      "lealtad": "9A",
+      "nota": "Yolanda y Juan Pablo confirman que les llega solo a ellos",
+      "carpeta": "web",
+      "depende": [
+        "I11"
       ]
     },
     {
