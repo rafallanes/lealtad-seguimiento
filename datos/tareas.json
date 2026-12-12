@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "personas": [
     "Pablo",
     "Luis Manuel",
@@ -638,14 +638,14 @@
     {
       "id": "I5",
       "area": "I",
-      "titulo": "Interior: rendir las cuentas 2025 (tras la Asamblea) y aclarar el certificado de 2024; confirmar por escrito que la DUP sigue vigente",
+      "titulo": "Interior: regularizar los certificados de aprobación de cuentas 2024 y 2025 (Asamblea 21/01) y confirmar que la DUP sigue vigente",
       "responsable": "Rafa",
       "apoyo": "Yolanda (con Contax), Pablo (firma), Juan Pablo (2024)",
       "fecha": "2027-02-15",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "en_curso",
       "entregable": "Justificantes de presentación",
       "lealtad": "9D",
-      "nota": "2024: rendida el 20/05/2025 por la gestoría anterior (registro REGAGE25e00042963895); el certificado que la acompaña cita una Asamblea de 31/03/2025 de la que no consta acta, y hay que aclararlo. 2025: Contax preparó el modelo en agosto y no se ha presentado. No firmar certificados de Asamblea sin acta que los respalde. Consultar a Juan Pablo",
+      "nota": "Las dos rendiciones están presentadas: 2024 el 20/05/2025 (REGAGE25e00042963895) y 2025 el 03/09/2026, fuera de plazo (REGAGE26e00077805287, Contax). Justificantes en 05 Evidencias. Problema común: los certificados citan Asambleas (31/03/2025 y 30/06/2026) sin acta y un Secretario que ya no lo era. Comprobar el nº de registro (31856 frente a 605372). Juan Pablo decide si se presenta un escrito de subsanación tras la Asamblea",
       "carpeta": "gestion",
       "depende": []
     },
@@ -771,7 +771,7 @@
     {
       "id": "I13",
       "area": "I",
-      "titulo": "Responder a Rocío (Lealtad): calendario de cuentas y rendición a Interior, y ofrecer las cuentas 2024-2025 para adelantar 4A, 4B y 6B",
+      "titulo": "Responder a Rocío (Lealtad): rendiciones a Interior de 2024 y 2025 presentadas, Asamblea del 21/01 y oferta de las cuentas 2024-2025 para adelantar 4A, 4B y 6B",
       "responsable": "Yolanda",
       "apoyo": "Rafa",
       "fecha": "2026-12-18",
@@ -806,7 +806,7 @@
       "estadoInicial": "pendiente",
       "entregable": "Captura de la DEHú + solicitud de certificado",
       "lealtad": "Acceso · 9D",
-      "nota": "dehu.redsara.es con el certificado digital de la asociación. Si hay un requerimiento, cambia el calendario",
+      "nota": "dehu.redsara.es con el certificado de la asociación. Las notificaciones de la rendición de 2025 van a Contax (Carlos Pino): preguntarle también a él",
       "carpeta": "gestion",
       "depende": []
     },
