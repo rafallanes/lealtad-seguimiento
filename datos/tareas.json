@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-17",
   "personas": [
     "Pablo",
     "Luis Manuel",
@@ -59,9 +59,9 @@
       "detalle": "Asistencia y composición, políticas, Plan 2027"
     },
     {
-      "fecha": "2027-01-21",
+      "fecha": "2027-01-20",
       "nombre": "Asamblea General",
-      "detalle": "Cuentas 2024-25 y Presupuesto 2027"
+      "detalle": "Miércoles 20/01, 17:00 · Cuentas 2024-25 y Presupuesto 2027"
     },
     {
       "fecha": "2027-02-15",
@@ -160,10 +160,10 @@
       "responsable": "Pablo",
       "apoyo": "Rafa",
       "fecha": "2026-12-11",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "hecho",
       "entregable": "Cartas de renuncia firmadas, si las hay",
       "lealtad": "3A · 3C",
-      "nota": "En privado. No se nombra a nadie en correos de grupo ni en documentos compartidos antes de la Junta",
+      "nota": "Renuncias por escrito de dos vocales, con efecto al terminar la Junta del 17/12 (Acuerdo 2). La Junta queda con 7 miembros",
       "carpeta": "junta",
       "depende": []
     },
@@ -174,7 +174,7 @@
       "responsable": "Todos",
       "apoyo": "",
       "fecha": "2026-12-15",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "hecho",
       "entregable": "Comentarios en los documentos",
       "lealtad": "2A · 5D · 6A",
       "nota": "",
@@ -188,10 +188,10 @@
       "responsable": "Pablo",
       "apoyo": "Rafa",
       "fecha": "2026-12-17",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "hecho",
       "entregable": "Acta firmada + 7 declaraciones",
       "lealtad": "3C · 3E · 9D",
-      "nota": "Grabar con Gemini; acta en 48 h",
+      "nota": "Celebrada el 17/12/2026 (17:15-17:58), 5-6 de 9 asistentes, todo aprobado. Borrador del acta enviado a la Junta: 48 h para observaciones y después a firma",
       "carpeta": "junta",
       "depende": []
     },
@@ -214,14 +214,14 @@
     {
       "id": "G6",
       "area": "G",
-      "titulo": "Asamblea General: aprobar cuentas 2024-2025 y Presupuesto 2027",
+      "titulo": "Asamblea General (miércoles 20/01/2027, 17:00): aprobar cuentas 2024-2025 y Presupuesto 2027",
       "responsable": "Rafa",
       "apoyo": "Pablo, Yolanda, Luis Manuel",
-      "fecha": "2027-01-21",
+      "fecha": "2027-01-20",
       "estadoInicial": "pendiente",
       "entregable": "Acta de la Asamblea",
       "lealtad": "6A · 9D",
-      "nota": "Comprobar plazo de convocatoria en Estatutos",
+      "nota": "Fecha cambiada en la Junta del 17/12 (antes 21/01 a las 19:00). Convocatoria a todos los socios el 18/12; cuentas y presupuesto a su disposición desde el 05/01",
       "carpeta": "junta",
       "depende": [
         "F3",
@@ -310,7 +310,7 @@
       "estadoInicial": "pendiente",
       "entregable": "Carta de encargo firmada",
       "lealtad": "Acceso",
-      "nota": "Libertad de elección de Luis Manuel; repetir con el auditor de confianza es válido si está en el ROAC. Contar qué salió de la reunión del 26/05/2026",
+      "nota": "Libertad de elección de Luis Manuel (auditor ROAC). Presupuesto 2.000 €; se recuerdan ofertas de unos 2.500 €: pedir más de una oferta y negociar (Acuerdo 10). Informe antes del 31/05/2027",
       "carpeta": "plantillas",
       "depende": []
     },
@@ -356,7 +356,7 @@
       "estadoInicial": "en_curso",
       "entregable": "Hoja de revisión firmada",
       "lealtad": "5D · 6B",
-      "nota": "Justificante del reintegro ya archivado. Regla: nunca se mezclan gastos personales",
+      "nota": "Justificante del reintegro ya archivado. Regla: nunca se mezclan gastos personales. Pendiente que Mateo justifique o se reintegre la diferencia de 107,41 € (Amazon/Prime 2026) antes del 15/01/2027",
       "carpeta": "plantillas",
       "depende": []
     },
@@ -370,7 +370,7 @@
       "estadoInicial": "pendiente",
       "entregable": "Factura + nota firmada por Pablo sobre la prenda (foto si la hay) + 3 justificantes",
       "lealtad": "5D · 3E",
-      "nota": "Pablo los recogió. La prenda infantil fue una muestra de camiseta (premio a un niño y prototipo de uniforme): se documenta, no se reintegra",
+      "nota": "Pablo los recogió. La prenda infantil fue una muestra de camiseta (premio a un niño y prototipo de uniforme): se documenta, no se reintegra. Los 385 € (Pablo) y 45 € (Cecilia) de 2024 son gastos de viaje solidario reembolsados (informado en la Junta del 17/12): falta su justificante antes del 15/01/2027",
       "carpeta": "plantillas",
       "depende": []
     },
@@ -540,7 +540,7 @@
       "estadoInicial": "pendiente",
       "entregable": "Registro + copias",
       "lealtad": "8C",
-      "nota": "Responsable pendiente de confirmar (Mateo).",
+      "nota": "Mateo acepta el voluntariado en la Junta del 17/12 (Acuerdo 11): solicitudes y procedimiento de voluntariado",
       "carpeta": "web",
       "depende": []
     },
@@ -598,7 +598,7 @@
       "estadoInicial": "en_curso",
       "entregable": "Declaración firmada",
       "lealtad": "3C",
-      "nota": "Fechas ya identificadas",
+      "nota": "Fechas identificadas. Se envía por correo a Cecilia y Juan: la imprimen, la firman los dos y la devuelven escaneada",
       "carpeta": "actas",
       "depende": []
     },
@@ -761,10 +761,10 @@
       "responsable": "Rafa",
       "apoyo": "Pablo",
       "fecha": "2026-12-16",
-      "estadoInicial": "en_curso",
+      "estadoInicial": "hecho",
       "entregable": "Aceptación por escrito",
       "lealtad": "9A",
-      "nota": "Propuesta enviada el 11/12/2026; falta su aceptación por escrito. El Acuerdo 4 del 17/12 le nombra",
+      "nota": "Juan Pablo acepta ser gestor externo del canal (informado en la Junta del 17/12, Acuerdo 4)",
       "carpeta": "junta",
       "depende": []
     },
@@ -803,10 +803,10 @@
       "responsable": "Pablo",
       "apoyo": "Rafa",
       "fecha": "2026-12-16",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "en_curso",
       "entregable": "Captura de la DEHú + solicitud de certificado",
       "lealtad": "Acceso · 9D",
-      "nota": "dehu.redsara.es con el certificado de la asociación. Las notificaciones de la rendición de 2025 van a Contax (Carlos Pino): preguntarle también a él",
+      "nota": "Pablo revisó la DEHú: solo un aviso de Hacienda sin requerimiento y la confirmación del RNA del depósito de las cuentas 2024. Falta: descargar todas las notificaciones, también las históricas, y enviarlas a Rafa para archivarlas en la carpeta DUP. Preguntar también a Contax (Carlos Pino)",
       "carpeta": "gestion",
       "depende": []
     },
@@ -839,7 +839,7 @@
       "estadoInicial": "pendiente",
       "entregable": "Web en el dominio",
       "lealtad": "7A",
-      "nota": "Adelantada: el canal tiene que verse en holysticproafrica.org antes del 31/12. Mantener las redirecciones de las URL antiguas.",
+      "nota": "Adelantada: el canal tiene que verse en holysticproafrica.org antes del 31/12. Mantener las redirecciones de las URL antiguas. El canal tiene que estar publicado antes del 31/12 (Acuerdo 4c), aunque la web completa salga después",
       "carpeta": "web",
       "depende": []
     },
@@ -904,6 +904,66 @@
       "depende": [
         "G6"
       ]
+    },
+    {
+      "id": "G11",
+      "area": "G",
+      "titulo": "Enviar a la Junta el borrador del acta del 17/12 y, si en 48 h no hay observaciones, pasarla a firma y archivarla",
+      "responsable": "Rafa",
+      "apoyo": "Pablo",
+      "fecha": "2026-12-21",
+      "estadoInicial": "en_curso",
+      "entregable": "Acta firmada en el Libro de Actas",
+      "lealtad": "3C · 9D",
+      "nota": "Borrador en 01 Junta Directiva (documento 11)",
+      "carpeta": "junta",
+      "depende": [
+        "G4"
+      ]
+    },
+    {
+      "id": "G12",
+      "area": "G",
+      "titulo": "Enviar a todos los socios la convocatoria de la Asamblea General del 20/01/2027 a las 17:00",
+      "responsable": "Rafa",
+      "apoyo": "Pablo",
+      "fecha": "2026-12-18",
+      "estadoInicial": "pendiente",
+      "entregable": "Correo de convocatoria a los socios",
+      "lealtad": "9D",
+      "nota": "Documento 15 ya actualizado. Las cuentas y el presupuesto, a disposición de los socios desde el 05/01/2027",
+      "carpeta": "junta",
+      "depende": [
+        "G4"
+      ]
+    },
+    {
+      "id": "C9",
+      "area": "C",
+      "titulo": "Felicitación navideña digital a socios y benefactores",
+      "responsable": "Pablo",
+      "apoyo": "Juan, Rafa",
+      "fecha": "2026-12-23",
+      "estadoInicial": "pendiente",
+      "entregable": "Felicitación enviada",
+      "lealtad": "7B",
+      "nota": "Pablo escribe el texto (personal, de agradecimiento) y lo manda a Juan y Rafa; Juan lo revisa; Rafa hace el diseño y se envía tras validarlo. A todos los socios y a quienes tienen certificado de donación",
+      "carpeta": "web",
+      "depende": []
+    },
+    {
+      "id": "C10",
+      "area": "C",
+      "titulo": "Revisar con Juan la nueva web y el gestor de contenidos (martes 22/12, 9:30)",
+      "responsable": "Rafa",
+      "apoyo": "Juan",
+      "fecha": "2026-12-22",
+      "estadoInicial": "pendiente",
+      "entregable": "Lista de cambios de textos acordada",
+      "lealtad": "7A",
+      "nota": "Antes: enviarle los enlaces de la web, GitHub y el gestor, y el libro de marca en PDF. Juan se da de alta en GitHub",
+      "carpeta": "web",
+      "depende": []
     }
   ],
   "hojaUrl": "https://docs.google.com/spreadsheets/d/1a5Eg10VdDFJmGq-1Y-Irr2BVqOcMAClIPBI1M1-cKNw/edit"
