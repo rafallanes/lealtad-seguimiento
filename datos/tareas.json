@@ -938,16 +938,32 @@
       ]
     },
     {
+      "id": "G13",
+      "area": "G",
+      "titulo": "Declarar Ficara, S.A. entidad vinculada en la Junta de marzo de 2027",
+      "responsable": "Rafa",
+      "apoyo": "Mateo",
+      "fecha": "2027-03-15",
+      "estadoInicial": "pendiente",
+      "entregable": "Acuerdo en el acta de la Junta de marzo y declaraciones de vínculos completadas",
+      "lealtad": "3E",
+      "nota": "Sin la participación de Luis Manuel ni de Yolanda. Antes, ambos completan a mano su declaración de vínculos 2026. Operaciones en el registro de partes vinculadas 2026 (doc 17)",
+      "carpeta": "junta",
+      "depende": [
+        "G4"
+      ]
+    },
+    {
       "id": "C9",
       "area": "C",
       "titulo": "Felicitación navideña digital a socios y benefactores",
       "responsable": "Pablo",
       "apoyo": "Juan, Rafa",
       "fecha": "2026-12-23",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "en_curso",
       "entregable": "Felicitación enviada",
       "lealtad": "7B",
-      "nota": "Pablo escribe el texto (personal, de agradecimiento) y lo manda a Juan y Rafa; Juan lo revisa; Rafa hace el diseño y se envía tras validarlo. A todos los socios y a quienes tienen certificado de donación",
+      "nota": "Texto de Pablo y diseño listos. Página sorpresa en la web (ruta oculta /navidad-2026/) y correo en HTML en borradores para que la Junta lo revise antes de enviarlo a socios y a quienes tienen certificado de donación",
       "carpeta": "web",
       "depende": []
     },
