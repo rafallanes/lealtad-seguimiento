@@ -29,7 +29,7 @@
     {
       "id": "A",
       "nombre": "Auditoría",
-      "descripcion": "Auditoría 2024 pendiente, inmovilizado y auditoría 2026"
+      "descripcion": "Inmovilizado y primera auditoría (cuentas 2026)"
     },
     {
       "id": "F",
@@ -275,16 +275,19 @@
     {
       "id": "A1",
       "area": "A",
-      "titulo": "Reunir la información de la auditoría 2024 y del inmovilizado de 19.960 € y pedir criterio a la auditora",
+      "titulo": "Preparar para la auditora de 2026 el expediente del inmovilizado de 19.960 € y pedirle criterio por escrito",
       "responsable": "Luis Manuel",
       "apoyo": "Yolanda, Pablo",
       "fecha": "2026-12-15",
-      "estadoInicial": "en_curso",
+      "estadoInicial": "pendiente",
       "entregable": "Respuesta escrita de la auditora",
       "lealtad": "6B",
-      "nota": "Falta: auditor, último email, reunión 26/05/2026",
+      "nota": "21/12: la auditoría de 2024 nunca llegó a contratarse; se empieza de cero con las cuentas de 2026. Al ser la primera auditoría, la auditora revisará también los saldos de apertura: el inmovilizado debe llegar regularizado al cierre de 2026 (ver A2 y A4).",
       "carpeta": "plantillas",
-      "depende": []
+      "depende": [
+        "A2",
+        "A3"
+      ]
     },
     {
       "id": "A2",
@@ -303,7 +306,7 @@
     {
       "id": "A3",
       "area": "A",
-      "titulo": "Elegir auditor ROAC (puede repetir con el de 2024) y contratar la auditoría 2026",
+      "titulo": "Elegir auditor ROAC y contratar la auditoría 2026 (primera auditoría de la asociación)",
       "responsable": "Luis Manuel",
       "apoyo": "Yolanda",
       "fecha": "2027-01-15",
@@ -869,7 +872,7 @@
       "estadoInicial": "en_curso",
       "entregable": "Capturas de los correos recibidos en cada buzón",
       "lealtad": "9A",
-      "nota": "21/12: enviadas dos pruebas anónimas (HPA-20261221-B2C221 a Yolanda y HPA-20261221-0B98F6 a Juan Pablo). Falta que confirmen la recepción.",
+      "nota": "21/12: enviadas dos pruebas anónimas (HPA-20261221-B2C221 a Yolanda y HPA-20261221-0B98F6 a Juan Pablo). Yolanda confirma la recepción; falta Juan Pablo.",
       "carpeta": "web",
       "depende": [
         "I11"
