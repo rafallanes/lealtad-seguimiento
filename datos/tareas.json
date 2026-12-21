@@ -641,15 +641,15 @@
     {
       "id": "I5",
       "area": "I",
-      "titulo": "Interior: regularizar los certificados de aprobación de cuentas 2024 y 2025 (Asamblea 21/01) y confirmar que la DUP sigue vigente",
+      "titulo": "Interior: regularizar los certificados de aprobación de cuentas 2024 y 2025 (Asamblea 20/01) y confirmar que la DUP sigue vigente",
       "responsable": "Rafa",
       "apoyo": "Yolanda (con Contax), Pablo (firma), Juan Pablo (2024)",
       "fecha": "2027-02-15",
       "estadoInicial": "en_curso",
-      "entregable": "Justificantes de presentación",
+      "entregable": "Justificantes de presentación, resolución de depósito y acta de la Asamblea 20/01",
       "lealtad": "9D",
-      "nota": "Las dos rendiciones están presentadas: 2024 el 20/05/2025 (REGAGE25e00042963895) y 2025 el 03/09/2026, fuera de plazo (REGAGE26e00077805287, Contax). Justificantes en 05 Evidencias. Problema común: los certificados citan Asambleas (31/03/2025 y 30/06/2026) sin acta y un Secretario que ya no lo era. Nº de registro aclarado: 31856 era el número autonómico; desde la resolución del RNA de 28/04/2014 (cambio a ámbito estatal) el número nacional es 605372. Resolución en 05 Evidencias. Criterio de Juan Pablo (16/12): no presentar subsanación salvo error material con toda la documentación que lo justifique (Asamblea, acta y acuerdos); si no, dejar constancia de la aprobación en el Libro de Actas (Asamblea 21/01). Pendiente: llamada de Rafa para concretar y copia de cualquier requerimiento de la DEHú",
-      "carpeta": "gestion",
+      "nota": "Hecho: las dos rendiciones están presentadas (2024 el 20/05/2025, REGAGE25e00042963895; 2025 el 03/09/2026, fuera de plazo, REGAGE26e00077805287, Contax). Notificación DEHú de Interior (rendición de cuentas de asociaciones de utilidad pública) puesta a disposición el 11/12 y aceptada por Pablo el 15/12: resolución de depósito de las cuentas 2024. Interior sigue tramitándonos como utilidad pública. Nº de registro aclarado: 605372 (RNA, ámbito estatal desde 28/04/2014; 31856 era el autonómico). Justificantes, resguardo DEHú y resolución en 05 Evidencias. Criterio de Juan Pablo (16/12): no presentar subsanación; dejar constancia de la aprobación de 2024 y 2025 en el Libro de Actas. Falta: Asamblea del 20/01 que aprueba 2024 y 2025 con acta firmada, y resolución de depósito de 2025 cuando llegue.",
+      "carpeta": "evidencias",
       "depende": []
     },
     {
