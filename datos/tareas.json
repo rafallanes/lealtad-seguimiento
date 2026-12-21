@@ -292,14 +292,14 @@
     {
       "id": "A2",
       "area": "A",
-      "titulo": "Expediente del anticipo de 19.960 € para la cancha municipal de Wukro (2024, obra no ejecutada por la guerra)",
+      "titulo": "Expediente de la cancha municipal de Wukro (2019-2020): soporte del inmovilizado de 19.960 €",
       "responsable": "Yolanda",
       "apoyo": "Pablo",
       "fecha": "2026-12-11",
       "estadoInicial": "en_curso",
-      "entregable": "Transferencia + declaración de Ángel y Regat sobre el destino del dinero + intento documentado con Laura Sanz",
+      "entregable": "Expediente en 05 Evidencias + extractos bancarios de los pagos 2019-2020 + acta de Junta que lo aprobó",
       "lealtad": "6B",
-      "nota": "21/12: el dinero se entregó en 2024 para reacondicionar una cancha en terreno municipal de Wukro y la obra no se hizo por el conflicto. No es la cancha «Yago Llanes» (Uganda). Clave: saber quién recibió el dinero y si se conserva, se gastó en parte o no es recuperable. Sin documentos con fecha antigua.",
+      "nota": "21/12: localizados en el correo de la Secretaría y archivados en 05 Evidencias: carta de garantía firmada y sellada del Alcalde de Wukro (nov. 2019: el Ayuntamiento vallará y mantendrá la cancha tras la transferencia legal del proyecto a la Administración de Wukro), presupuesto cerrado (718.493,56 birr), liquidación de la contraparte, planos y reclamación de agosto de 2020 (pista ejecutada en parte, 28x20 m). Paralizado por la guerra de Tigray (nov. 2020). Falta: transferencias de 2019-2020 en los extractos, acta de Junta que aprobó la obra y los envíos, y cuadrar 19.960 € con los pagos en birr. Ya no depende de Laura Sanz. No es la cancha «Yago Llanes» (Uganda).",
       "carpeta": "plantillas",
       "depende": []
     },
@@ -327,7 +327,7 @@
       "estadoInicial": "pendiente",
       "entregable": "Asiento + acuerdo de Junta",
       "lealtad": "6B",
-      "nota": "Propuesta: dar de baja el inmovilizado y tratarlo según el destino real del dinero (gasto no reintegrable, o fondos en poder de la contraparte aplicables a proyectos de Wukro), con criterio escrito de la auditora y acuerdo de Junta. Proyecto pausado, no cerrado.",
+      "nota": "Propuesta: dar de baja el inmovilizado al cierre de 2026. La cancha se construyó en suelo municipal para transferirla al Ayuntamiento de Wukro (carta del Alcalde, nov. 2019): no es un activo controlado por la asociación. Tratamiento según criterio escrito de la auditora (ayuda a la actividad y, en su caso, deterioro), con acuerdo de Junta. Proyecto pausado por el conflicto, no cerrado.",
       "carpeta": "plantillas",
       "depende": [
         "A1"
