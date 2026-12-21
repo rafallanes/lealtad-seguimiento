@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-21",
   "personas": [
     "Pablo",
     "Luis Manuel",
@@ -743,14 +743,14 @@
     {
       "id": "I11",
       "area": "I",
-      "titulo": "Crear los buzones canal@ (solo Yolanda) y canal-externo@ (solo Juan Pablo) y la cuenta que envía los correos del formulario",
-      "responsable": "Jon",
-      "apoyo": "Rafa",
+      "titulo": "Cuenta remitente del formulario del canal y destinatarios configurados en Vercel",
+      "responsable": "Rafa",
+      "apoyo": "Yolanda",
       "fecha": "2026-12-16",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "hecho",
       "entregable": "Buzones creados y credenciales en Vercel",
       "lealtad": "9A",
-      "nota": "Pasos en PENDIENTES.md del repo de la web. Nadie más que el titular debe poder leer cada buzón.",
+      "nota": "Resuelto el 21/12 sin buzones del dominio: el formulario envía directamente a los correos de Yolanda y Juan Pablo desde holystic.canal.web@gmail.com (contraseña de aplicación como Secret en Vercel). Pendiente: pasar esa cuenta a Yolanda.",
       "carpeta": "politicas",
       "depende": []
     },
@@ -817,10 +817,10 @@
       "responsable": "Jon",
       "apoyo": "Rafa",
       "fecha": "2026-12-31",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "hecho",
       "entregable": "Captura de la página publicada",
       "lealtad": "9A · 7A",
-      "nota": "Cambiar canal.activo a true solo tras el Acuerdo 4 del 17/12",
+      "nota": "Activado el 21/12: visible en el pie y en Transparencia de ong-holystic.vercel.app. En el dominio, cuando Jon cambie las DNS (C6).",
       "carpeta": "web",
       "depende": [
         "I11",
@@ -836,10 +836,10 @@
       "responsable": "Jon",
       "apoyo": "Rafa, Juan",
       "fecha": "2026-12-30",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "en_curso",
       "entregable": "Web en el dominio",
       "lealtad": "7A",
-      "nota": "Adelantada: el canal tiene que verse en holysticproafrica.org antes del 31/12. Mantener las redirecciones de las URL antiguas. El canal tiene que estar publicado antes del 31/12 (Acuerdo 4c), aunque la web completa salga después",
+      "nota": "21/12: dominio añadido en Vercel. Jon cambia las DNS el 22/12 por la tarde (A @ y CNAME www), sin tocar MX: el correo es de Google.",
       "carpeta": "web",
       "depende": []
     },
@@ -850,10 +850,10 @@
       "responsable": "Jon",
       "apoyo": "Rafa",
       "fecha": "2026-12-22",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "hecho",
       "entregable": "Enlace al PDF en la página del canal",
       "lealtad": "9A · 7A",
-      "nota": "Rafa le pasa la versión aprobada el 17/12",
+      "nota": "Subido el 21/12 como v2.1: se suprimen los correos canal@ y canal-externo@ (no se crearon). Ajuste a ratificar en la próxima Junta.",
       "carpeta": "politicas",
       "depende": [
         "G4"
@@ -866,10 +866,10 @@
       "responsable": "Jon",
       "apoyo": "Yolanda",
       "fecha": "2026-12-23",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "en_curso",
       "entregable": "Capturas de los correos recibidos en cada buzón",
       "lealtad": "9A",
-      "nota": "Yolanda y Juan Pablo confirman que les llega solo a ellos",
+      "nota": "21/12: enviadas dos pruebas anónimas (HPA-20261221-B2C221 a Yolanda y HPA-20261221-0B98F6 a Juan Pablo). Falta que confirmen la recepción.",
       "carpeta": "web",
       "depende": [
         "I11"
