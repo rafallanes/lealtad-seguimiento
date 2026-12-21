@@ -289,14 +289,14 @@
     {
       "id": "A2",
       "area": "A",
-      "titulo": "Recuperar el convenio firmado del inmovilizado de quien lo custodia",
+      "titulo": "Expediente del anticipo de 19.960 € para la cancha municipal de Wukro (2024, obra no ejecutada por la guerra)",
       "responsable": "Yolanda",
       "apoyo": "Pablo",
       "fecha": "2026-12-11",
       "estadoInicial": "en_curso",
-      "entregable": "Convenio o respuesta por escrito",
+      "entregable": "Transferencia + declaración de Ángel y Regat sobre el destino del dinero + intento documentado con Laura Sanz",
       "lealtad": "6B",
-      "nota": "Reunión de Junta 21/12: Yolanda pide a Laura Sanz un correo que confirme que no tiene el convenio, para archivarlo como justificación interna.",
+      "nota": "21/12: el dinero se entregó en 2024 para reacondicionar una cancha en terreno municipal de Wukro y la obra no se hizo por el conflicto. No es la cancha «Yago Llanes» (Uganda). Clave: saber quién recibió el dinero y si se conserva, se gastó en parte o no es recuperable. Sin documentos con fecha antigua.",
       "carpeta": "plantillas",
       "depende": []
     },
@@ -324,7 +324,7 @@
       "estadoInicial": "pendiente",
       "entregable": "Asiento + acuerdo de Junta",
       "lealtad": "6B",
-      "nota": "",
+      "nota": "Propuesta: dar de baja el inmovilizado y tratarlo según el destino real del dinero (gasto no reintegrable, o fondos en poder de la contraparte aplicables a proyectos de Wukro), con criterio escrito de la auditora y acuerdo de Junta. Proyecto pausado, no cerrado.",
       "carpeta": "plantillas",
       "depende": [
         "A1"
