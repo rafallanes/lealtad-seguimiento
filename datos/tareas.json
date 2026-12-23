@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-23",
   "personas": [
     "Pablo",
     "Luis Manuel",
@@ -221,7 +221,7 @@
       "estadoInicial": "pendiente",
       "entregable": "Acta de la Asamblea",
       "lealtad": "6A · 9D",
-      "nota": "Fecha cambiada en la Junta del 17/12 (antes 21/01 a las 19:00). Convocatoria a todos los socios el 18/12; cuentas y presupuesto a su disposición desde el 05/01",
+      "nota": "1.ª convocatoria martes 19/01/2027 a las 17:00 y 2.ª miércoles 20/01/2027 a las 17:00 (art. 8 de los Estatutos: 24 h entre ambas). La sesión se celebra el 20/01. Convocatoria a todos los socios antes del 04/01/2027; cuentas y presupuesto a su disposición desde el 05/01.",
       "carpeta": "junta",
       "depende": [
         "F3",
@@ -278,7 +278,7 @@
       "titulo": "Preparar para la auditora de 2026 el expediente del inmovilizado de 19.960 € y pedirle criterio por escrito",
       "responsable": "Luis Manuel",
       "apoyo": "Yolanda, Pablo",
-      "fecha": "2026-12-15",
+      "fecha": "2027-01-31",
       "estadoInicial": "pendiente",
       "entregable": "Respuesta escrita de la auditora",
       "lealtad": "6B",
@@ -369,7 +369,7 @@
       "titulo": "Completar justificantes: factura de Decathlon con NIF, nota sobre la prenda infantil y soporte de los 470,85 € (billete de Antía)",
       "responsable": "Pablo",
       "apoyo": "Yolanda",
-      "fecha": "2026-12-15",
+      "fecha": "2027-01-15",
       "estadoInicial": "pendiente",
       "entregable": "Factura + nota firmada por Pablo sobre la prenda (foto si la hay) + 3 justificantes",
       "lealtad": "5D · 3E",
@@ -930,7 +930,7 @@
       "titulo": "Enviar a todos los socios la convocatoria de la Asamblea General del 20/01/2027 a las 17:00",
       "responsable": "Rafa",
       "apoyo": "Pablo",
-      "fecha": "2026-12-18",
+      "fecha": "2027-01-04",
       "estadoInicial": "pendiente",
       "entregable": "Correo de convocatoria a los socios",
       "lealtad": "9D",
