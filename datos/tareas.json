@@ -436,14 +436,14 @@
     {
       "id": "P1",
       "area": "P",
-      "titulo": "Matronas por África: cerrar el proyecto",
+      "titulo": "Matronas por África: cerrar el proyecto y pasar las formaciones a la línea de formación sanitaria",
       "responsable": "Cecilia",
       "apoyo": "Rafa",
       "fecha": "2027-01-31",
       "estadoInicial": "hecho",
       "entregable": "Ficha + informe",
       "lealtad": "2A · 2C",
-      "nota": "Reunión de Junta 21/12: proyecto cerrado, nunca llegó a arrancar como programa. Las formaciones puntuales entran en la línea de formación sanitaria. Web actualizada (proyecto «Cerrado»).",
+      "nota": "Acuerdo 8.c del 17/12/2026.",
       "carpeta": "plan",
       "depende": []
     },
@@ -515,7 +515,7 @@
       "estadoInicial": "pendiente",
       "entregable": "Capturas de la web",
       "lealtad": "7A · 7B · 9A",
-      "nota": "Ver Checklist web",
+      "nota": "Hecho el 23/12: Junta (7), estatutos, 15 normas en PDF y declaración de gratuidad. Falta: donantes vinculados (clínica y Alcamar).",
       "carpeta": "web",
       "depende": []
     },
@@ -543,7 +543,7 @@
       "estadoInicial": "pendiente",
       "entregable": "Registro + copias",
       "lealtad": "8C",
-      "nota": "Reunión de Junta 21/12: se habla con Mateo más adelante.",
+      "nota": "Mateo asume el voluntariado (Acuerdo 11 del 17/12/2026).",
       "carpeta": "web",
       "depende": []
     },
@@ -598,10 +598,10 @@
       "responsable": "Rafa",
       "apoyo": "Cecilia, Juan",
       "fecha": "2026-12-14",
-      "estadoInicial": "en_curso",
+      "estadoInicial": "hecho",
       "entregable": "Declaración firmada",
       "lealtad": "3C",
-      "nota": "Fechas identificadas. Se envía por correo a Cecilia y Juan: la imprimen, la firman los dos y la devuelven escaneada",
+      "nota": "Declaración firmada por Cecilia y Juan, archivada en 06 Libro de Actas › A (cuaderno de firmas, «ya firmados»).",
       "carpeta": "actas",
       "depende": []
     },
@@ -746,7 +746,7 @@
     {
       "id": "I11",
       "area": "I",
-      "titulo": "Cuenta remitente del formulario del canal y destinatarios configurados en Vercel",
+      "titulo": "Cuenta remitente del formulario del canal y destinatarios configurados en Vercel (sin buzones canal@ ni canal-externo@)",
       "responsable": "Rafa",
       "apoyo": "Yolanda",
       "fecha": "2026-12-16",
@@ -764,10 +764,10 @@
       "responsable": "Rafa",
       "apoyo": "Pablo",
       "fecha": "2026-12-16",
-      "estadoInicial": "hecho",
+      "estadoInicial": "en_curso",
       "entregable": "Aceptación por escrito",
       "lealtad": "9A",
-      "nota": "Juan Pablo acepta ser gestor externo del canal (informado en la Junta del 17/12, Acuerdo 4)",
+      "nota": "Acepta y la Junta le nombra (Acuerdo 4 del 17/12). Falta su aceptación firmada antes del 31/12/2026 (cuaderno de firmas).",
       "carpeta": "junta",
       "depende": []
     },
@@ -778,10 +778,10 @@
       "responsable": "Yolanda",
       "apoyo": "Rafa",
       "fecha": "2026-12-18",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "hecho",
       "entregable": "Correo enviado",
       "lealtad": "Acceso · 4A · 4B · 6B",
-      "nota": "Borrador en el correo de Rafa a Yolanda",
+      "nota": "Enviado por Rafa el 22/12/2026 con Yolanda y Pablo en copia; Rocío responde el 22/12 y propone reunión en enero (I16).",
       "carpeta": "gestion",
       "depende": []
     },
@@ -842,7 +842,7 @@
       "estadoInicial": "en_curso",
       "entregable": "Web en el dominio",
       "lealtad": "7A",
-      "nota": "21/12: dominio añadido en Vercel. Jon cambia las DNS el 22/12 por la tarde (A @ y CNAME www), sin tocar MX: el correo es de Google.",
+      "nota": "Dominio añadido en Vercel; a 23/12 holysticproafrica.org sigue en el WordPress. Jon cambia las DNS el 29/12 (A @ y CNAME www), sin tocar MX.",
       "carpeta": "web",
       "depende": []
     },
@@ -918,7 +918,7 @@
       "estadoInicial": "en_curso",
       "entregable": "Acta firmada en el Libro de Actas",
       "lealtad": "3C · 9D",
-      "nota": "Borrador en 01 Junta Directiva (documento 11)",
+      "nota": "Borrador enviado el 17/12; plazo de 48 h vencido. Añadida nota de la Secretaría del 23/12 (horas de la convocatoria). Pasar a firma con las actas del cuaderno.",
       "carpeta": "junta",
       "depende": [
         "G4"
@@ -934,7 +934,7 @@
       "estadoInicial": "pendiente",
       "entregable": "Correo de convocatoria a los socios",
       "lealtad": "9D",
-      "nota": "Documento 15 ya actualizado. Las cuentas y el presupuesto, a disposición de los socios desde el 05/01/2027",
+      "nota": "Documento 15 actualizado el 23/12: 1.ª convocatoria 19/01 a las 17:00, 2.ª 20/01 a las 17:00; puntos de la cancha de Wukro y gratuidad de la Junta añadidos. Enviar antes del 04/01/2027.",
       "carpeta": "junta",
       "depende": [
         "G4"
@@ -953,6 +953,7 @@
       "nota": "Sin la participación de Luis Manuel ni de Yolanda. Antes, ambos completan a mano su declaración de vínculos 2026. Operaciones en el registro de partes vinculadas 2026 (doc 17)",
       "carpeta": "junta",
       "depende": [
+        "G15",
         "G4"
       ]
     },
@@ -977,12 +978,58 @@
       "responsable": "Rafa",
       "apoyo": "Juan",
       "fecha": "2026-12-22",
-      "estadoInicial": "pendiente",
+      "estadoInicial": "hecho",
       "entregable": "Lista de cambios de textos acordada",
       "lealtad": "7A",
-      "nota": "Antes: enviarle los enlaces de la web, GitHub y el gestor, y el libro de marca en PDF. Juan se da de alta en GitHub",
+      "nota": "Reunión hecha el 22/12; resumen enviado a la Junta el mismo día. Falta el usuario de GitHub de Juan.",
       "carpeta": "web",
       "depende": []
+    },
+    {
+      "apoyo": "Yolanda, Pablo",
+      "estadoInicial": "pendiente",
+      "entregable": "Notas de la reunión",
+      "lealtad": "Estrategia",
+      "nota": "Rocío propone la semana del 11/01 o la siguiente (correo del 22/12/2026). Fijar fecha y mandar invitación.",
+      "carpeta": "gestion",
+      "depende": [
+        "I13"
+      ],
+      "id": "I16",
+      "area": "I",
+      "titulo": "Reunión con Rocío (Lealtad) para repasar el plan y el calendario",
+      "responsable": "Rafa",
+      "fecha": "2027-01-22"
+    },
+    {
+      "apoyo": "Pablo",
+      "estadoInicial": "pendiente",
+      "entregable": "Acuerdo en el acta de marzo",
+      "lealtad": "3C · 5D · 9A",
+      "nota": "Canal: se suprimen los buzones canal@ y canal-externo@ (no se crearon). Tarjeta: el Acuerdo 6 dice conciliación mensual y la Política 214 trimestral; proponer trimestral. Asamblea: 1.ª convocatoria 19/01 y 2.ª 20/01 por el art. 8 (nota de la Secretaría del 23/12 en el acta del 17/12).",
+      "carpeta": "junta",
+      "depende": [
+        "G7"
+      ],
+      "id": "G14",
+      "area": "G",
+      "titulo": "Junta de marzo: ratificar los ajustes de diciembre (canal v2.1, frecuencia de conciliación de la tarjeta y horas de la convocatoria de la Asamblea)",
+      "responsable": "Rafa",
+      "fecha": "2027-03-15"
+    },
+    {
+      "apoyo": "Rafa",
+      "estadoInicial": "pendiente",
+      "entregable": "Nota del acta completada",
+      "lealtad": "3E",
+      "nota": "Hoy figura «[Alcamar, S.L. / Ficara, S.A.: confirmar]». Necesario antes de declarar Ficara entidad vinculada (G13).",
+      "carpeta": "junta",
+      "depende": [],
+      "id": "G15",
+      "area": "G",
+      "titulo": "Confirmar en qué empresa trabaja Yolanda (Alcamar o Ficara) y completar la nota del acta del 17/12",
+      "responsable": "Yolanda",
+      "fecha": "2026-12-30"
     }
   ],
   "hojaUrl": "https://docs.google.com/spreadsheets/d/1a5Eg10VdDFJmGq-1Y-Irr2BVqOcMAClIPBI1M1-cKNw/edit"
