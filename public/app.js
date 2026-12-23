@@ -108,7 +108,7 @@ function verVista(v) {
 
 /* ---------- Pintado ---------- */
 function pintarTodo() {
-  pintarHoja(); pintarFiltros(); pintarKpis(); pintarTareas(); pintarColgadas(); pintarLinea(); pintarMapa(); pintarLealtad(); pintarInforme();
+  pintarHoja(); pintarFiltros(); pintarKpis(); pintarChecklist(); pintarTareas(); pintarColgadas(); pintarLinea(); pintarMapa(); pintarLealtad(); pintarInforme();
 }
 function pintarFiltros() {
   const r = $('#f-resp');
@@ -324,6 +324,37 @@ function pintarLealtad() {
   }).join('');
 }
 
+/* ---------- Checklist ---------- */
+function pintarChecklist() {
+  const r = $('#c-resp');
+  if (!r.options.length) {
+    r.add(new Option('Todos', '')); r.add(new Option('Solo lo mío', '__yo'));
+    PERSONAS.forEach((p) => r.add(new Option(p, p)));
+    D.areas.forEach((a) => $('#c-area').add(new Option(a.nombre, a.id)));
+  }
+  const quien = r.value === '__yo' ? yo : r.value, area = $('#c-area').value;
+  const ts = D.tareas.filter((t) => (!quien || esDe(t, quien)) && (!area || t.area === area));
+  const porFecha = (a, b) => a.fecha.localeCompare(b.fecha);
+  const abiertas = ts.filter(abierta).sort(porFecha);
+  const hechas = ts.filter((t) => !abierta(t)).sort((a, b) => porFecha(b, a));
+  const fila = (t) => {
+    const hecha = !abierta(t), d = dias(t.fecha);
+    const cuando = hecha ? '' : d < 0 ? `<span class="ck__venc">vencida hace ${nd(-d)}</span>` : d <= 7 ? `<span class="ck__pronto">${d === 0 ? 'hoy' : 'en ' + nd(d)}</span>` : '';
+    return `<li class="ck${hecha ? ' ck--hecha' : ''}${estadoDe(t) === 'en_curso' ? ' ck--curso' : ''}">
+      <button type="button" class="ck__caja" data-check="${t.id}" aria-label="${hecha ? 'Reabrir' : 'Marcar como hecha'}: ${esc(t.titulo)}">${hecha ? '✓' : ''}</button>
+      <button type="button" class="ck__texto" data-abrir="${t.id}">${esc(t.titulo)}</button>
+      <span class="ck__meta"><span class="ck__resp">${esc(t.responsable)}</span><span class="ck__fecha">${fmt(t.fecha)}</span>${cuando}</span>
+    </li>`;
+  };
+  const pct = ts.length ? Math.round((hechas.length / ts.length) * 100) : 0;
+  $('#checklist').innerHTML = `
+    <p class="ck__resumen"><b>${hechas.length}</b> de ${ts.length} hechas · ${pct}%<span class="barra"><i style="width:${pct}%"></i></span></p>
+    <h3 class="ck__titulo">Pendiente (${abiertas.length})</h3>
+    <ul class="cklista">${abiertas.map(fila).join('') || '<li class="vacio">Nada pendiente. 🎉</li>'}</ul>
+    ${$('#c-hechas').checked ? `<h3 class="ck__titulo">Hecho (${hechas.length})</h3><ul class="cklista">${hechas.map(fila).join('')}</ul>` : ''}`;
+}
+['#c-resp', '#c-area', '#c-hechas'].forEach((s) => $(s).addEventListener('change', pintarChecklist));
+
 /* ---------- Ficha de tarea ---------- */
 let abiertaId = null;
 document.addEventListener('click', (e) => {
@@ -493,7 +524,7 @@ $('#b-csv').addEventListener('click', () => {
 /* ---------- Arranque ---------- */
 (async () => {
   if (!codigo || !yo) return mostrarAcceso();
-  try { await cargar(); entrar(); verVista(location.hash.slice(1) || 'tareas'); }
+  try { await cargar(); entrar(); verVista(location.hash.slice(1) || 'checklist'); }
   catch (err) { mostrarAcceso(err.status === 401 ? 'Vuelve a introducir el código.' : 'No se pudo cargar: ' + err.message); }
 })();
 setInterval(() => { if (!document.hidden && codigo && !$('#ficha').open) cargar().catch(() => {}); }, 60000);

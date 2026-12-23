@@ -43,7 +43,8 @@
       <div class="hoja-estado" id="hoja-estado" hidden></div>
       <div class="kpis" id="kpis"></div>
       <nav class="pestanas" role="tablist" aria-label="Vistas">
-        <button role="tab" data-vista="tareas" aria-selected="true">Tareas</button>
+        <button role="tab" data-vista="checklist" aria-selected="true">Checklist</button>
+        <button role="tab" data-vista="tareas">Tareas</button>
         <button role="tab" data-vista="linea">Línea del tiempo</button>
         <button role="tab" data-vista="colgadas">Colgadas <span class="contador" id="n-colgadas"></span></button>
         <button role="tab" data-vista="mapa">Mapa</button>
@@ -54,6 +55,15 @@
     </header>
 
     <main>
+      <!-- CHECKLIST -->
+      <section data-panel="checklist" hidden>
+        <div class="filtros">
+          <label>Quién <select id="c-resp"></select></label>
+          <label>Área <select id="c-area"><option value="">Todas</option></select></label>
+          <label class="check-ver"><input type="checkbox" id="c-hechas" checked /> Mostrar lo hecho</label>
+        </div>
+        <div id="checklist"></div>
+      </section>
       <!-- TAREAS -->
       <section data-panel="tareas">
         <div class="plazos" role="group" aria-label="Plazo">
